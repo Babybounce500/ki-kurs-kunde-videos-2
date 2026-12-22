@@ -1,0 +1,357 @@
+WEBVTT
+
+00:00:00.400 --> 00:00:03.966
+Willkommen zum Zusatzmodul Wie LLMs wirklich
+funktionieren.
+
+00:00:04.016 --> 00:00:12.729
+Das ist das tiefste Modul dieser Reihe: Wir
+öffnen den Deckel und schauen hinein, von
+der einzelnen Nervenzelle bis zur
+Million-Token-Maschine.
+
+00:00:12.779 --> 00:00:19.470
+Danach verstehst du nicht nur, was ein
+Sprachmodell kann, sondern warum es das kann
+und wo seine Grenze liegt.
+
+00:00:20.733 --> 00:00:22.438
+Warum lohnt der Deep-Dive?
+
+00:00:22.488 --> 00:00:33.035
+Wer versteht, wie ein LLM lernt und denkt,
+schreibt bessere Aufträge, erkennt
+Halluzinationen früher und weiß, wann eine
+Aufgabe besser an ein Werkzeug geht.
+
+00:00:33.085 --> 00:00:39.583
+Und du verstehst, warum dein Gespräch nichts
+vergisst, obwohl das Modell sich an nichts
+erinnert.
+
+00:00:40.858 --> 00:00:45.227
+Ein neuronales Netz ist ein Gewebe aus
+simplen Recheneinheiten.
+
+00:00:45.277 --> 00:00:50.559
+Jede Einheit nimmt Zahlen entgegen,
+gewichtet sie und gibt eine Zahl weiter.
+
+00:00:50.609 --> 00:00:53.926
+Erst Millionen davon zusammen ergeben
+Verhalten.
+
+00:00:53.976 --> 00:00:59.678
+Keine programmierten Regeln, sondern
+Gewichte, die aus Beispielen entstanden
+sind.
+
+00:01:00.942 --> 00:01:03.516
+Moderne Sprachmodelle sind Transformer.
+
+00:01:03.566 --> 00:01:10.177
+Ihr Kern ist Attention: Jedes Wort schaut
+sich das ganze Umfeld an und fragt, wer ist
+hier wichtig.
+
+00:01:10.227 --> 00:01:18.452
+In Max ging zur Bank, weil er Geld abheben
+wollte, entscheidet der Satz, dass das
+Geldhaus gemeint ist, nicht die Sitzbank.
+
+00:01:19.733 --> 00:01:26.364
+Bevor das Modell liest, wird dein Text in
+Tokens zerlegt, Wortstücke von oft drei bis
+vier Zeichen.
+
+00:01:26.414 --> 00:01:32.504
+Deutsch kostet mehr Tokens als Englisch,
+weil Umlaute und lange Wörter zerschnitten
+werden.
+
+00:01:32.554 --> 00:01:37.093
+Alles Rechnen passiert auf diesen Zahlen,
+nie auf deinen Buchstaben.
+
+00:01:38.358 --> 00:01:40.989
+Wie viel hat so ein Modell gelesen?
+
+00:01:41.039 --> 00:01:45.585
+Große Modelle lernen auf zehn bis fünfzehn
+Billionen Tokens.
+
+00:01:45.635 --> 00:01:48.956
+Die Bibel sind ungefähr eine Million Tokens.
+
+00:01:49.006 --> 00:01:53.399
+Das Modell liest also das Äquivalent von
+Millionen Bibeln.
+
+00:01:53.449 --> 00:01:56.693
+Krieg und Frieden sind rund 750.000 Tokens.
+
+00:01:56.743 --> 00:02:02.898
+Ein Kontextfenster mit einer Million Tokens
+fasst die komplette Bibel auf einmal.
+
+00:02:04.150 --> 00:02:10.118
+Training heißt in Billionen Durchgängen ein
+einziges Spiel: das nächste Wort
+vorhersagen.
+
+00:02:10.168 --> 00:02:12.214
+Aus Internet, Büchern und Code.
+
+00:02:12.264 --> 00:02:17.352
+Liegt das Modell falsch, werden seine
+Gewichte ein kleines Stück korrigiert.
+
+00:02:17.402 --> 00:02:23.370
+Nach Billionen solcher Korrekturen
+beherrscht es Grammatik, Stil, Code und
+Zusammenhänge.
+
+00:02:24.650 --> 00:02:27.464
+Der Motor dahinter ist Backpropagation.
+
+00:02:27.514 --> 00:02:37.452
+Der Fehler läuft rückwärts durchs Netz, und
+jedes der Milliarden Gewichte dreht sich
+minimal in die Richtung, die den Fehler
+verringert.
+
+00:02:37.502 --> 00:02:43.400
+Gradientenabstieg wie Bergabgehen im Nebel:
+kleine Schritte, sehr oft wiederholt.
+
+00:02:44.692 --> 00:02:49.056
+Deine educated-guessing-These ist richtig,
+mit einer Ergänzung.
+
+00:02:49.106 --> 00:02:55.853
+Frühe Sprachmodelle waren Markov-Ketten: das
+nächste Wort aus den letzten beiden Wörtern
+geraten.
+
+00:02:55.903 --> 00:02:57.044
+Ein LLM rät auch.
+
+00:02:57.094 --> 00:03:02.719
+Aber es rät mit dem ganzen Kontext im Blick
+und mit Milliarden gelernten Mustern.
+
+00:03:02.769 --> 00:03:05.592
+Gebildetes Raten auf einer anderen Stufe.
+
+00:03:06.858 --> 00:03:08.935
+Bedeutung wird zu Geometrie.
+
+00:03:08.985 --> 00:03:13.264
+Jedes Token wird zu einem Vektor, einer
+Richtung im Raum.
+
+00:03:13.314 --> 00:03:17.592
+König und Königin liegen nah, König und
+Kühlschrank fern.
+
+00:03:17.642 --> 00:03:24.048
+Und Beziehungen werden rechenbar: König
+minus Mann plus Frau landet nahe bei
+Königin.
+
+00:03:25.317 --> 00:03:28.640
+Diese Logik steckt hinter semantischer Suche
+und RAG.
+
+00:03:28.690 --> 00:03:35.387
+Deine Dokumente werden zu Vektoren, die
+Frage ebenfalls, und die KI holt die
+inhaltlich nächsten Passagen.
+
+00:03:35.437 --> 00:03:40.097
+Deshalb findet diese Suche Treffer, die kein
+Stichwort-Suchfeld je findet.
+
+00:03:41.358 --> 00:03:45.389
+Reasoning-Modelle gehen einen Schritt
+weiter: Sie denken laut.
+
+00:03:45.439 --> 00:03:51.840
+Sie zerlegen die Aufgabe, probieren Wege,
+finden Fehler und korrigieren sich, bevor
+sie antworten.
+
+00:03:51.890 --> 00:03:57.238
+Das kostet Zeit und Rechenleistung, hilft
+aber bei Mathe, Logik und Planung enorm.
+
+00:03:58.525 --> 00:04:01.626
+Nach dem Grundstudium kommt die
+Spezialisierung.
+
+00:04:01.676 --> 00:04:07.598
+Finetuning trainiert das Modell mit
+kuratierten Beispielen auf einen Stil oder
+Fachbereich.
+
+00:04:07.648 --> 00:04:12.521
+LoRA macht das günstig, indem nur winzige
+Zusatzschichten trainiert werden.
+
+00:04:12.571 --> 00:04:16.525
+RLHF prägt die Umgangsform: hilfreich,
+ehrlich, ungefährlich.
+
+00:04:17.817 --> 00:04:20.074
+Der System-Prompt ist die Dauerrolle.
+
+00:04:20.124 --> 00:04:26.497
+Er steht immer ganz oben im Kontext, bleibt
+unsichtbar und prägt Ton, Regeln und Grenzen
+jeder Antwort.
+
+00:04:26.547 --> 00:04:31.797
+Wenn sich ein Assistent seltsam verhält,
+liegt die Ursache oft dort, nicht im Modell.
+
+00:04:33.067 --> 00:04:36.835
+Und jetzt das Wichtigste: Die KI erinnert
+sich an nichts.
+
+00:04:36.885 --> 00:04:40.118
+Es gibt kein Gedächtnis zwischen den
+Nachrichten.
+
+00:04:40.168 --> 00:04:49.496
+Bei jedem Senden wird der ganze Verlauf,
+System-Prompt, alle Fragen, alle Antworten,
+erneut in den Kontext gelegt, sozusagen neu
+gestempelt.
+
+00:04:49.546 --> 00:04:53.917
+Was du als Gespräch erlebst, ist immer die
+komplette Wiederholung.
+
+00:04:55.192 --> 00:05:03.472
+Ist das Fenster voll, wird es eng: Ältere
+Nachrichten werden gekürzt oder verdichtet,
+Zusammenfassungen ersetzen den Verlauf.
+
+00:05:03.522 --> 00:05:07.404
+Deshalb verliert ein langes Gespräch Details
+von ganz oben.
+
+00:05:07.454 --> 00:05:13.402
+Prüfe lange Vorhaben deshalb anhand eigener
+Notizen, nicht aus dem Gedächtnis des
+Modells.
+
+00:05:14.692 --> 00:05:19.154
+Beim Schreiben wird Wort für Wort gewürfelt,
+mit Temperatur.
+
+00:05:19.204 --> 00:05:24.418
+Niedrig heißt sicher und trocken, hoch heißt
+mutig und fehleranfällig.
+
+00:05:24.468 --> 00:05:33.442
+Halluzinationen entstehen, wenn die
+Wahrscheinlichkeit täuscht: Das plausibelste
+nächste Wort ist nicht immer das wahre.
+
+00:05:34.733 --> 00:05:42.336
+Beim Coding sammelt der Agent zuerst
+Kontext: Dateien lesen, Struktur verstehen,
+dann planen, dann editieren.
+
+00:05:42.386 --> 00:05:47.462
+Compiler- und Testfehler sind sein Kompass,
+er lernt aus der Rückmeldung.
+
+00:05:47.512 --> 00:05:50.973
+Deshalb hilft es ihm enorm, wenn Tests
+existieren.
+
+00:05:52.233 --> 00:05:59.961
+Bildmodelle arbeiten umgekehrt: Aus reinem
+Rauschen wird schrittweise ein Bild
+destilliert, gesteuert von deinem Prompt.
+
+00:06:00.011 --> 00:06:02.618
+Dein Text wird in den Bildraum übersetzt.
+
+00:06:02.668 --> 00:06:07.803
+Details wie Finger oder Text im Bild sind
+deshalb die klassischen Stolpersteine.
+
+00:06:09.067 --> 00:06:13.248
+Video-Generierung kombiniert Bildqualität
+mit Zeitkonsistenz.
+
+00:06:13.298 --> 00:06:18.381
+Jede Szene muss zur vorherigen passen,
+Bewegung wird als Richtung gelernt.
+
+00:06:18.431 --> 00:06:23.722
+Animation heißt: Charakter, Licht und
+Kamerapfad über Sekunden stabil halten.
+
+00:06:23.772 --> 00:06:25.317
+Das ist der harte Teil.
+
+00:06:26.608 --> 00:06:33.750
+Terminal-Use ist ein Regelkreis: Der Agent
+denkt, setzt einen Befehl ab, liest die
+Ausgabe, korrigiert.
+
+00:06:33.800 --> 00:06:37.800
+So navigiert er Dateien, startet Server und
+behebt Fehler.
+
+00:06:37.850 --> 00:06:42.338
+Die Qualität steht und fällt mit der
+Rückmeldung, die er bekommt.
+
+00:06:43.608 --> 00:06:50.976
+Browser-Use funktioniert ähnlich: Das Modell
+liest die Seitenstruktur, klickt, tippt,
+scrollt und prüft das Ergebnis.
+
+00:06:51.026 --> 00:06:54.336
+Da Seiten dynamisch sind, rät es
+gelegentlich falsch.
+
+00:06:54.386 --> 00:06:59.028
+Deshalb immer im Blick behalten und keine
+sensiblen Daten blind übergeben.
+
+00:07:00.317 --> 00:07:10.332
+Bleibt die Grenze: Ein LLM rechnet nicht wie
+ein Taschenrechner, kennt nichts nach seinem
+Trainingsstichtag und erfindet bei
+Wissenslücken glatt klingende Sätze.
+
+00:07:10.382 --> 00:07:14.021
+Gegenmittel: Recherche-Tools, Rechen-Tools,
+Quellen prüfen.
+
+00:07:14.071 --> 00:07:17.897
+Das Modell ist der Spezialist für Sprache,
+nicht für Wahrheit.
+
+00:07:19.150 --> 00:07:20.162
+Die Checkliste.
+
+00:07:20.212 --> 00:07:27.028
+Tokens sind die Währung, das Kontextfenster
+die Tafel, die bei jedem Senden neu
+beschrieben wird.
+
+00:07:27.078 --> 00:07:35.876
+Training ist gebildetes Raten in Billionen
+Schritten, Finetuning die Spezialisierung,
+Embeddings die Bedeutung als Geometrie.
+
+00:07:35.926 --> 00:07:40.690
+Und dein Hebel bleibt: guter Kontext, klare
+Rolle, ehrliche Prüfung.

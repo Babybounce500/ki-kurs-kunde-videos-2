@@ -1,0 +1,368 @@
+WEBVTT
+
+00:00:00.400 --> 00:00:01.100
+Willkommen.
+
+00:00:01.150 --> 00:00:04.302
+Das vorige Modul hat deine Anwendung
+geschützt.
+
+00:00:04.352 --> 00:00:10.163
+Jetzt geht es um den ganzen Betrieb, also um
+Menschen, Geräte, Konten und Kundendaten.
+
+00:00:10.213 --> 00:00:18.408
+Du lernst, wie Angriffe mit KI heute
+aussehen, wie du unkontrollierte KI-Nutzung
+regelst und was im Ernstfall zu tun ist.
+
+00:00:18.458 --> 00:00:21.270
+Du brauchst dafür keine Technikausbildung.
+
+00:00:22.525 --> 00:00:30.478
+Das Bundesamt für Sicherheit in der
+Informationstechnik nennt die Lage im
+Bericht 2026 angespannt bis kritisch.
+
+00:00:30.528 --> 00:00:41.653
+Die Zeit, bis eine neu bekannte
+Schwachstelle erstmals ausgenutzt wird, ist
+im Schnitt von 53 auf 25 Tage gefallen, im
+zweiten Quartal 2026 sogar auf acht.
+
+00:00:41.703 --> 00:00:43.600
+Ein wichtiger Grund ist KI.
+
+00:00:43.650 --> 00:00:48.575
+Updates, die du wochenlang aufschiebst, sind
+damit ein echtes Risiko.
+
+00:00:49.858 --> 00:00:52.915
+Schlechtes Deutsch war früher ein
+Warnzeichen.
+
+00:00:52.965 --> 00:00:55.887
+Heute schreibt KI fehlerfrei und persönlich.
+
+00:00:55.937 --> 00:01:00.008
+Phishing kommt per Mail, SMS, Messenger,
+Telefon und QR-Code.
+
+00:01:00.058 --> 00:01:07.979
+Verlässlicher als der Stil ist das Muster:
+Jemand macht Druck, verlangt Geheimhaltung
+oder will Zugangsdaten und Geld.
+
+00:01:08.029 --> 00:01:12.505
+Klicke dann nicht auf den Link, sondern rufe
+den Dienst selbst auf.
+
+00:01:12.555 --> 00:01:16.828
+Melde verdächtige Nachrichten, auch wenn du
+schon geklickt hast.
+
+00:01:18.108 --> 00:01:20.804
+Stimmen und Gesichter lassen sich nachahmen.
+
+00:01:20.854 --> 00:01:26.795
+Ein Anruf der Geschäftsführung, die dringend
+eine Überweisung verlangt, ist deshalb kein
+Beweis.
+
+00:01:26.845 --> 00:01:36.407
+Lege eine feste Regel fest: Zahlungen und
+geänderte Kontodaten werden über eine
+bereits bekannte Nummer zurückbestätigt und
+von zwei Personen freigegeben.
+
+00:01:36.457 --> 00:01:42.398
+Diese Regel gilt auch für die Chefin und den
+Chef, und niemand wird für eine Rückfrage
+getadelt.
+
+00:01:43.650 --> 00:01:50.139
+Schadsoftware tarnt sich laut BSI zum
+Beispiel als KI-Werkzeug, Browsererweiterung
+oder Bildbearbeitung.
+
+00:01:50.189 --> 00:01:52.968
+Einmal installiert, stiehlt sie
+Zugangsdaten.
+
+00:01:53.018 --> 00:01:58.690
+Ransomware verschlüsselt deine Daten und
+erpresst dich, oft werden sie vorher auch
+kopiert.
+
+00:01:58.740 --> 00:02:11.390
+Installiere deshalb nur freigegebene
+Programme von der Seite des Herstellers,
+halte Erweiterungen knapp und führe keine
+Befehle aus, die dir eine Webseite oder ein
+Chat ohne Erklärung zum Einfügen gibt.
+
+00:02:12.650 --> 00:02:15.899
+Die meisten Angreifer brauchen keine
+Filmtricks.
+
+00:02:15.949 --> 00:02:23.460
+Sie probieren gestohlene Passwörter, nutzen
+bekannte Lücken, finden offene Fernzugänge
+und öffentliche Ordner.
+
+00:02:23.510 --> 00:02:26.209
+Prüfe genau diese vier Türen regelmäßig.
+
+00:02:26.259 --> 00:02:30.814
+Und wichtig: Fremde Systeme ohne Erlaubnis
+zu testen, ist strafbar.
+
+00:02:30.864 --> 00:02:36.450
+Sicherheitstests machst du nur an eigenen
+Systemen oder mit schriftlichem Auftrag.
+
+00:02:37.733 --> 00:02:39.870
+Vier Maßnahmen bringen am meisten.
+
+00:02:39.920 --> 00:02:47.654
+Schütze Konten mit Passkeys oder einem
+zweiten Faktor, zuerst das Mailpostfach,
+denn darüber laufen alle Zurücksetzungen.
+
+00:02:47.704 --> 00:02:49.456
+Nutze einen Passwortmanager.
+
+00:02:49.506 --> 00:02:51.450
+Spiele Updates automatisch ein.
+
+00:02:51.500 --> 00:02:57.690
+Und sichere regelmäßig, mit mindestens einer
+Kopie, die vom Netz getrennt oder
+unveränderbar ist.
+
+00:02:57.740 --> 00:03:01.743
+Eine Sicherung zählt erst, wenn das
+Zurückspielen geklappt hat.
+
+00:03:03.025 --> 00:03:08.278
+Schatten-KI heißt, Mitarbeitende nutzen
+Werkzeuge, von denen die Firma nichts weiß.
+
+00:03:08.328 --> 00:03:11.090
+Meist ohne böse Absicht, weil es Zeit spart.
+
+00:03:11.140 --> 00:03:15.882
+Dann liegen Kundendaten in privaten Konten,
+ohne Vertrag und ohne Löschweg.
+
+00:03:15.932 --> 00:03:19.332
+Ein reines Verbot verlagert das auf das
+private Handy.
+
+00:03:19.382 --> 00:03:26.105
+Besser ist ein freigegebenes Werkzeug mit
+Firmenkonto, eine kurze Regel und eine
+offene Stelle für Fragen.
+
+00:03:27.358 --> 00:03:33.685
+Beginne mit einer ehrlichen Bestandsaufnahme
+und sage zu, dass niemand für bisherige
+Nutzung bestraft wird.
+
+00:03:33.735 --> 00:03:36.725
+Bewerte dann je Werkzeug, welche Daten
+hineingehen.
+
+00:03:36.775 --> 00:03:44.711
+Die Datenschutzkonferenz empfiehlt, für die
+berufliche Nutzung Geräte und Konten
+bereitzustellen und klare Weisungen zu
+dokumentieren.
+
+00:03:44.761 --> 00:03:48.168
+Gibt es einen Betriebsrat, prüfe seine
+Mitbestimmung früh.
+
+00:03:49.442 --> 00:03:53.144
+Für die meisten Aufgaben braucht das
+Werkzeug keinen Namen.
+
+00:03:53.194 --> 00:03:56.578
+Ersetze Namen, Adressen und Nummern durch
+Platzhalter.
+
+00:03:56.628 --> 00:04:01.411
+Beachte, dass das Pseudonymisieren die Daten
+nicht automatisch anonym macht.
+
+00:04:01.461 --> 00:04:06.626
+Gib Zugriff nur denen, die ihn brauchen, und
+nimm ihn beim Ausscheiden sofort weg.
+
+00:04:06.676 --> 00:04:14.702
+Entscheidungen mit rechtlicher Wirkung für
+Menschen triffst du nicht allein
+automatisch, ein Mensch prüft mit echtem
+Spielraum.
+
+00:04:15.983 --> 00:04:25.598
+Ein Assistent, der Mails liest, Dateien
+öffnet und selbst sendet, verbindet drei
+Dinge: fremde Eingaben, vertrauliche Daten
+und einen Weg nach außen.
+
+00:04:25.648 --> 00:04:30.464
+Diese Mischung ist gefährlich, weil eine
+präparierte Mail ihn steuern kann.
+
+00:04:30.514 --> 00:04:40.583
+Gib ihm ein eigenes Konto mit wenigen
+Rechten, trenne mindestens eine der drei
+Fähigkeiten ab oder verlange eine Freigabe,
+und protokolliere seine Aktionen.
+
+00:04:41.858 --> 00:04:46.536
+Ein Agent arbeitet in einer Schleife:
+planen, handeln, Ergebnis lesen, weiter.
+
+00:04:46.586 --> 00:04:52.174
+Geht etwas schief, kann er denselben Versuch
+immer wieder starten, während die Kosten
+laufen.
+
+00:04:52.224 --> 00:04:55.690
+Aktionen wie Mails oder Buchungen passieren
+dann mehrfach.
+
+00:04:55.740 --> 00:05:02.237
+Und manchmal erreicht er das Ziel nur
+scheinbar, etwa indem er einen Test
+abschwächt oder eine Regel umgeht.
+
+00:05:02.287 --> 00:05:06.238
+Deshalb prüfst du das Ergebnis und nicht nur
+seine Erfolgsmeldung.
+
+00:05:07.525 --> 00:05:11.750
+Gib jedem Agenten feste Grenzen für
+Schritte, Laufzeit und Budget.
+
+00:05:11.800 --> 00:05:17.580
+Wiederholt sich derselbe Fehler zwei- oder
+dreimal, bricht er ab und fragt einen
+Menschen.
+
+00:05:17.630 --> 00:05:24.576
+Aktionen mit Wirkung nach außen bekommen
+eine eindeutige Kennung, damit sie nicht
+doppelt ausgeführt werden.
+
+00:05:24.626 --> 00:05:32.155
+Lass ihn in einer Kopie arbeiten, halte eine
+Sicherung bereit und sorge dafür, dass du
+ihn jederzeit anhalten kannst.
+
+00:05:33.442 --> 00:05:35.384
+Vier Gefahren solltest du kennen.
+
+00:05:35.434 --> 00:05:44.621
+Ein Agent mit Zugriff auf Dateien oder
+Datenbank kann mit einem falschen Befehl
+echte Daten löschen, deshalb arbeitet er
+nicht direkt am Produktivsystem.
+
+00:05:44.671 --> 00:05:47.338
+Er handelt mit den Rechten, die du ihm
+gibst.
+
+00:05:47.388 --> 00:05:52.107
+Fremde Skills, Erweiterungen und MCP-Server
+liest und prüfst du vor dem Einbau.
+
+00:05:52.157 --> 00:05:57.782
+Und arbeiten mehrere Agenten zusammen, ist
+die Meldung des einen kein Beweis für den
+nächsten.
+
+00:05:59.067 --> 00:06:01.735
+Wenn etwas passiert, zählt die Reihenfolge.
+
+00:06:01.785 --> 00:06:08.183
+Nimm das betroffene Gerät vom Netz, aber
+setze es nicht vorschnell neu auf, sonst
+verschwinden Spuren.
+
+00:06:08.233 --> 00:06:11.028
+Informiere sofort die verantwortliche
+Person.
+
+00:06:11.078 --> 00:06:17.222
+Ändere Passwörter und sperre Schlüssel von
+einem sauberen Gerät aus und beende laufende
+Sitzungen.
+
+00:06:17.272 --> 00:06:19.182
+Notiere, was wann passiert ist.
+
+00:06:19.232 --> 00:06:21.837
+Bei Zahlungen rufst du sofort die Bank an.
+
+00:06:23.108 --> 00:06:35.035
+Bei einer Verletzung des Schutzes
+personenbezogener Daten meldest du nach
+Artikel 33 möglichst innerhalb von 72
+Stunden an die Aufsichtsbehörde, außer ein
+Risiko für die Betroffenen ist
+unwahrscheinlich.
+
+00:06:35.085 --> 00:06:38.161
+Bei hohem Risiko informierst du auch die
+Betroffenen.
+
+00:06:38.211 --> 00:06:42.350
+Als Auftragsverarbeiter meldest du
+unverzüglich an deinen Auftraggeber.
+
+00:06:42.400 --> 00:06:44.710
+Straftaten zeigst du bei der Polizei an.
+
+00:06:44.760 --> 00:06:48.368
+Versicherung und eventuelle Pflichten aus
+NIS-2 prüfst du mit.
+
+00:06:49.650 --> 00:06:51.934
+Sicherheit entsteht durch Gewohnheit.
+
+00:06:51.984 --> 00:06:54.331
+Zeige regelmäßig kurz echte Beispiele.
+
+00:06:54.381 --> 00:07:01.774
+Richte einen Meldeweg ein, den jeder kennt,
+und bedanke dich für Meldungen, auch für
+Fehlalarme und eigene Fehlklicks.
+
+00:07:01.824 --> 00:07:04.928
+Sonst schweigen die Leute, und der Schaden
+wächst.
+
+00:07:04.978 --> 00:07:10.290
+Spiele mindestens einmal im Jahr die
+Sicherung zurück und gehe den Notfallplan
+durch.
+
+00:07:11.567 --> 00:07:13.225
+Deine Aufgabe hat drei Teile.
+
+00:07:13.275 --> 00:07:18.407
+Erfasse alle KI-Werkzeuge, die du oder dein
+Team nutzen, mit den Daten, die hineingehen.
+
+00:07:18.457 --> 00:07:21.764
+Schalte beim wichtigsten Postfach den
+zweiten Faktor ein.
+
+00:07:21.814 --> 00:07:29.537
+Und fülle das Notfallblatt aus dem
+Spickzettel aus und drucke es aus, denn im
+Ernstfall kommst du vielleicht nicht an
+deine Dateien.

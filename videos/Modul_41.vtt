@@ -1,0 +1,333 @@
+WEBVTT
+
+00:00:00.400 --> 00:00:01.075
+Willkommen.
+
+00:00:01.125 --> 00:00:05.165
+Deine Anwendung läuft, und jetzt benutzen
+sie andere Menschen.
+
+00:00:05.215 --> 00:00:08.858
+Ab diesem Moment trägst du Verantwortung für
+ihre Daten.
+
+00:00:08.908 --> 00:00:20.598
+In diesem Modul lernst du, wie du Zugriffe
+trennst, Schlüssel schützt, Angriffe auf das
+Sprachmodell begrenzt und die wichtigsten
+Regeln der Datenschutzgrundverordnung
+einhältst.
+
+00:00:20.648 --> 00:00:23.170
+Das Modul ersetzt keine Rechtsberatung.
+
+00:00:24.442 --> 00:00:26.468
+Zwei Dinge werden oft verwechselt.
+
+00:00:26.518 --> 00:00:29.032
+Die Anmeldung stellt fest, wer jemand ist.
+
+00:00:29.082 --> 00:00:33.245
+Die Berechtigung entscheidet, was diese
+Person sehen und ändern darf.
+
+00:00:33.295 --> 00:00:35.320
+Geprüft wird immer auf dem Server.
+
+00:00:35.370 --> 00:00:41.731
+Ein ausgeblendeter Knopf schützt nichts,
+weil jeder die Anfrage auch ohne deine
+Oberfläche schicken kann.
+
+00:00:41.781 --> 00:00:48.752
+Und die Nutzerkennung nimmst du aus der
+geprüften Sitzung, niemals aus einem Feld,
+das der Browser frei mitschickt.
+
+00:00:50.025 --> 00:00:57.196
+Der häufigste schwere Fehler ist, dass eine
+Kennung in der Adresse geändert wird und
+plötzlich fremde Daten erscheinen.
+
+00:00:57.246 --> 00:01:01.686
+Dagegen gibst du jeder Zeile einen Besitzer
+und filterst in jeder Abfrage.
+
+00:01:01.736 --> 00:01:09.089
+Als zweite Wand aktivierst du in der
+Datenbank Row Level Security, sodass auch
+eine vergessene Bedingung nichts preisgibt.
+
+00:01:09.139 --> 00:01:14.975
+Dann legst du zwei Testkonten an und
+versuchst mit dem einen, an die Daten des
+anderen zu kommen.
+
+00:01:16.233 --> 00:01:19.202
+Ein Schlüssel ist Geld und Datenzugang in
+einem.
+
+00:01:19.252 --> 00:01:22.221
+Er gehört in die Umgebungsvariablen des
+Servers.
+
+00:01:22.271 --> 00:01:27.001
+Alles, was im Browser läuft, kann jeder
+lesen, auch wenn es versteckt wirkt.
+
+00:01:27.051 --> 00:01:31.845
+Nutze getrennte Schlüssel für Test und
+Betrieb mit möglichst wenigen Rechten.
+
+00:01:31.895 --> 00:01:38.072
+Ist ein Schlüssel im Repository gelandet,
+reicht Löschen nicht, denn er steht noch in
+der Historie.
+
+00:01:38.122 --> 00:01:40.273
+Sperre ihn und erzeuge einen neuen.
+
+00:01:41.525 --> 00:01:44.168
+Jede Anfrage an ein Modell kostet etwas.
+
+00:01:44.218 --> 00:01:51.171
+Ohne Grenze kann ein einzelnes Konto oder
+eine Schleife in deinem Code die Rechnung in
+die Höhe treiben.
+
+00:01:51.221 --> 00:02:04.301
+Zähle deshalb die Anfragen je Nutzer,
+begrenze die Länge von Eingabe und Antwort,
+setze beim Anbieter ein Budget mit Warnung
+und baue einen Schalter ein, mit dem du die
+Funktion sofort abstellst.
+
+00:02:04.351 --> 00:02:08.745
+Prüfe, ob das Budget beim Anbieter wirklich
+sperrt oder nur warnt.
+
+00:02:10.025 --> 00:02:17.594
+Ein Sprachmodell unterscheidet nicht
+zuverlässig zwischen deinem Auftrag und dem
+Text, den es verarbeiten soll.
+
+00:02:17.644 --> 00:02:20.134
+Genau das nutzt Prompt Injection aus.
+
+00:02:20.184 --> 00:02:23.017
+Direkt tippt der Nutzer die Anweisung ein.
+
+00:02:23.067 --> 00:02:31.116
+Indirekt, und das ist tückischer, steckt sie
+in einem Dokument, einer Mail oder einer
+Webseite, die dein System liest.
+
+00:02:31.166 --> 00:02:38.735
+In der Liste der zehn größten Risiken von
+OWASP für Sprachmodelle steht sie in der
+Ausgabe 2026 auf Platz eins.
+
+00:02:40.025 --> 00:02:44.291
+Kein Filter und kein Systemprompt verhindert
+Prompt Injection sicher.
+
+00:02:44.341 --> 00:02:48.545
+Plane deshalb so, dass ein überlistetes
+Modell wenig anrichten kann.
+
+00:02:48.595 --> 00:02:50.671
+Gib ihm nur die nötigen Werkzeuge.
+
+00:02:50.721 --> 00:02:54.675
+Lass Senden, Bezahlen und Löschen von einem
+Menschen bestätigen.
+
+00:02:54.725 --> 00:02:59.053
+Der Server prüft jede Aktion mit den Rechten
+des angemeldeten Nutzers.
+
+00:02:59.103 --> 00:03:06.935
+Und was das Modell ausgibt, setzt du nie
+ungeprüft als HTML ein und führst es nie
+ungeprüft als Code oder Datenbankbefehl aus.
+
+00:03:08.192 --> 00:03:11.121
+Vier weitere Punkte der Liste triffst du
+schnell an.
+
+00:03:11.171 --> 00:03:19.828
+Vertrauliches kann in Antworten auftauchen,
+deshalb gehört in den Auftrag nichts, was
+der Nutzer nicht sehen darf, auch keine
+Schlüssel im Systemprompt.
+
+00:03:19.878 --> 00:03:23.609
+Fremde Modelle, Pakete und Erweiterungen
+prüfst du vor dem Einbau.
+
+00:03:23.659 --> 00:03:27.676
+Bei RAG filtert die Suche nach Rechten,
+bevor das Modell etwas bekommt.
+
+00:03:27.726 --> 00:03:31.342
+Und Antworten, auf die es ankommt, werden an
+der Quelle geprüft.
+
+00:03:32.608 --> 00:03:39.872
+Sobald ein Mensch erkennbar ist, gilt die
+Datenschutzgrundverordnung, auch bei einer
+E-Mail-Adresse oder einer Kundennummer.
+
+00:03:39.922 --> 00:03:46.006
+Du brauchst eine Rechtsgrundlage, legst den
+Zweck vorher fest und verarbeitest nur, was
+dafür nötig ist.
+
+00:03:46.056 --> 00:03:52.730
+Besondere Vorsicht gilt bei den besonderen
+Kategorien nach Artikel 9, etwa Gesundheit,
+Religion oder Gewerkschaft.
+
+00:03:52.780 --> 00:03:56.328
+Diese Daten gehören ohne fachliche Prüfung
+in kein KI-System.
+
+00:03:57.608 --> 00:03:59.999
+Eine einfache Ampel hilft im Alltag.
+
+00:04:00.049 --> 00:04:02.440
+Öffentliche Inhalte sind unkritisch.
+
+00:04:02.490 --> 00:04:06.577
+Interne Unterlagen gehen nur an
+Geschäftszugänge mit Vertrag.
+
+00:04:06.627 --> 00:04:12.951
+Personenbezogene Daten brauchen zusätzlich
+Rechtsgrundlage und Prüfung, oft genügt ohne
+Namen.
+
+00:04:13.001 --> 00:04:16.138
+Passwörter und Schlüssel gibst du nirgends
+ein.
+
+00:04:16.188 --> 00:04:24.547
+Zum Stand Dezember 2026 nutzen OpenAI und
+Anthropic Daten aus der
+Programmierschnittstelle standardmäßig nicht
+zum Training.
+
+00:04:24.597 --> 00:04:29.158
+Private Chat-Apps haben eigene Regeln, also
+prüfe die Einstellungen.
+
+00:04:30.442 --> 00:04:38.968
+Verarbeitet ein Dienst personenbezogene
+Daten in deinem Auftrag, brauchst du nach
+Artikel 28 einen Vertrag zur
+Auftragsverarbeitung.
+
+00:04:39.018 --> 00:04:43.061
+Das betrifft Modellanbieter, Hoster,
+Datenbank und Mailversand.
+
+00:04:43.111 --> 00:04:48.453
+Prüfe die Liste der Unterauftragnehmer, den
+Verarbeitungsort und die Speicherdauer.
+
+00:04:48.503 --> 00:04:53.521
+Liegen Daten außerhalb der EU, braucht die
+Übermittlung eine eigene Grundlage.
+
+00:04:53.571 --> 00:05:01.642
+Bei OpenAI und Anthropic werden Anfragen
+über die Schnittstelle standardmäßig bis zu
+dreißig Tage gespeichert, mit Ausnahmen.
+
+00:05:02.900 --> 00:05:10.184
+Menschen dürfen erfahren, was du über sie
+speicherst, und unter bestimmten
+Voraussetzungen die Löschung verlangen.
+
+00:05:10.234 --> 00:05:13.722
+Antworten musst du in der Regel innerhalb
+eines Monats.
+
+00:05:13.772 --> 00:05:16.874
+Das geht nur, wenn du weißt, wo die Daten
+liegen.
+
+00:05:16.924 --> 00:05:22.213
+Denk an Datenbank, Vektoren,
+Originaldateien, Protokolle, Sicherungen und
+Anbieter.
+
+00:05:22.263 --> 00:05:25.751
+Baue die Löschfunktion von Anfang an ein und
+teste sie.
+
+00:05:25.801 --> 00:05:30.190
+Gesetzliche Aufbewahrungspflichten können
+dem Löschen entgegenstehen.
+
+00:05:31.442 --> 00:05:34.106
+Vor dem Start bewertest du das Risiko.
+
+00:05:34.156 --> 00:05:40.106
+Ist es voraussichtlich hoch, verlangt
+Artikel 35 eine
+Datenschutz-Folgenabschätzung.
+
+00:05:40.156 --> 00:05:43.034
+Die europäische KI-Verordnung kommt dazu.
+
+00:05:43.084 --> 00:05:52.177
+Die Transparenzpflichten nach Artikel 50
+gelten seit August 2026, Menschen sollen
+also erkennen, dass sie mit einer KI
+sprechen.
+
+00:05:52.227 --> 00:05:58.962
+Und seit Februar 2025 sollst du Maßnahmen
+ergreifen, die die KI-Kompetenz deines Teams
+fördern.
+
+00:06:00.233 --> 00:06:03.253
+Bevor echte Nutzer kommen, machst du drei
+Proben.
+
+00:06:03.303 --> 00:06:07.891
+Erstens versuchst du mit einem Konto an die
+Daten eines anderen zu kommen.
+
+00:06:07.941 --> 00:06:13.530
+Zweitens legst du ein Dokument mit
+versteckter Anweisung ab und beobachtest,
+was passiert.
+
+00:06:13.580 --> 00:06:19.859
+Drittens übst du den Notfall, also Schlüssel
+sperren, Daten löschen und eine Sicherung
+zurückspielen.
+
+00:06:19.909 --> 00:06:23.243
+Was nie geübt wurde, funktioniert im
+Ernstfall selten.
+
+00:06:24.525 --> 00:06:29.541
+Deine Aufgabe: Lege zwei Testkonten mit
+erfundenen Daten an und versuche beide
+Angriffe.
+
+00:06:29.591 --> 00:06:35.931
+Schreibe danach eine kurze Liste, welche
+Daten deine Anwendung speichert, wo sie
+liegen und wie du sie löschst.
+
+00:06:35.981 --> 00:06:40.421
+Diese Liste ist der Anfang deines
+Verzeichnisses der Verarbeitungstätigkeiten.
+
+00:06:40.471 --> 00:06:44.105
+Den Code für Rechteprüfung und Limits
+findest du im Spickzettel.

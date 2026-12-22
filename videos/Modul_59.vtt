@@ -1,0 +1,526 @@
+WEBVTT
+
+00:00:00.400 --> 00:00:03.538
+Willkommen zum Spezialmodul KI-Bots und
+Automatisierung.
+
+00:00:03.588 --> 00:00:17.146
+Ein Bot ist Software, die eine Aufgabe
+selbstständig erledigt — und genau das macht
+ihn zum ersten echten Mitarbeiter, der
+keinen Urlaub braucht: Er antwortet in
+Sekunden, nachts wie am Wochenende, und er
+sortiert, was sonst liegen bleibt.
+
+00:00:17.196 --> 00:00:25.858
+Aber die häufigste Ursache für gescheiterte
+Bot-Projekte steht schon am Anfang: Wer
+einen Bot bauen will, der alles kann,
+bekommt einen, der nichts kann.
+
+00:00:25.908 --> 00:00:28.875
+Deshalb gilt in dieser Lektion: ein Bot, ein
+Auftrag.
+
+00:00:28.925 --> 00:00:39.238
+Wir gehen die Kanäle durch — Website-Chat,
+WhatsApp, E-Mail, Telefon — und enden bei
+den echten Agenten, die sich selbst Aufgaben
+senden und per Heartbeat zu festen Zeiten
+aufwachen.
+
+00:00:39.288 --> 00:00:42.882
+Über allem stehen die Guardrails: Budget,
+Freigaben, Protokolle.
+
+00:00:42.932 --> 00:00:45.330
+Der Bot arbeitet für dich, nicht umgekehrt.
+
+00:00:46.608 --> 00:00:57.981
+Der Chatbot ist der digitale Empfang deines
+Betriebs, und sein größter Vorteil ist die
+Geschwindigkeit: Die erste Antwort kommt in
+Sekunden, nicht nach drei Stunden.
+
+00:00:58.031 --> 00:01:09.197
+Standardfragen — Öffnungszeiten, Preise,
+Bestellstatus, Rückgabe — löst er sofort,
+und genau diese 60 bis 80 Prozent des
+Frageaufkommens fressen sonst deine Zeit.
+
+00:01:09.247 --> 00:01:13.212
+Aber zwei Eigenschaften entscheiden über gut
+und schlecht.
+
+00:01:13.262 --> 00:01:22.074
+Erstens das Wissen: Ein guter Bot antwortet
+aus deinen Dokumenten und Daten — im
+Fachjargon RAG, Retrieval Augmented
+Generation.
+
+00:01:22.124 --> 00:01:27.544
+Fragst du ihn außerhalb dieses Wissens, sagt
+er höflich, dass er es nicht weiß.
+
+00:01:27.594 --> 00:01:35.021
+Halluzinierte Preise oder erfundene
+Konditionen kosten mehr Vertrauen, als zehn
+richtige Antworten aufbauen.
+
+00:01:35.071 --> 00:01:47.829
+Zweitens die Übergabe: Der Bot erkennt, wann
+er am Ende ist — Frust im Ton, ein
+Sonderfall, ein wichtiger Kunde — und gibt
+an einen Menschen weiter, samt vollständigem
+Gesprächsverlauf.
+
+00:01:47.879 --> 00:01:51.498
+Niemand soll zweimal erzählen müssen, was er
+braucht.
+
+00:01:52.775 --> 00:02:03.998
+WhatsApp ist der Kanal mit der niedrigsten
+Hürde überhaupt, denn fast jeder Nutzer hat
+die App bereits geöffnet — kein Download,
+keine Registrierung, keine neue Plattform,
+die niemand annimmt.
+
+00:02:04.048 --> 00:02:07.169
+Über die Business API hängt dein Bot direkt
+dort drin.
+
+00:02:07.219 --> 00:02:08.754
+Drei Dinge musst du kennen.
+
+00:02:08.804 --> 00:02:20.908
+Erstens die Regeln: Massennachrichten
+brauchen von Meta genehmigte Vorlagen, und
+es gibt Zeitfenster, in denen nur
+vordefinierte Nachrichten erlaubt sind — wer
+das missachtet und spammt, verliert die
+Nummer.
+
+00:02:20.958 --> 00:02:35.000
+Zweitens der neue Sprachkanal: WhatsApp
+führt Sprachanrufe und Sprachnachrichten in
+dieselbe Konversation ein, und Umfragen
+zeigen, dass rund drei Viertel der Kunden
+genau das wollen — im Chat beginnen und am
+Telefon enden, in einem Thread.
+
+00:02:35.050 --> 00:02:40.460
+Drittens die Synchronisation: Jede
+Nachricht, jeder Tag, jeder gebuchte Termin
+landet im CRM.
+
+00:02:40.510 --> 00:02:45.275
+Der Bot vergisst nichts, und dein Kunde
+bekommt automatisch die Terminbestätigung.
+
+00:02:46.525 --> 00:02:51.729
+Der E-Mail-Bot verwandelt deinen Posteingang
+von einer Falle in einen Prozess.
+
+00:02:51.779 --> 00:02:53.615
+Erste Stufe: klassifizieren.
+
+00:02:53.665 --> 00:03:08.772
+Jede eingehende Mail wird erkannt —
+Rechnung, Produktanfrage, Beschwerde, Spam —
+und jeder Typ bekommt seinen eigenen Weg:
+Die Rechnung geht in die Buchhaltung, die
+Beschwerde mit hoher Priorität an dich, der
+Spam ins Archiv.
+
+00:03:08.822 --> 00:03:11.264
+Zweite Stufe: Entwürfe statt Versand.
+
+00:03:11.314 --> 00:03:18.540
+Der Bot schreibt Antwortentwürfe, und zwar
+mit Kontext aus deinem CRM — er kennt die
+Historie des Absenders.
+
+00:03:18.590 --> 00:03:20.628
+Du liest, verbesserst, sendest.
+
+00:03:20.678 --> 00:03:25.949
+Erstkontakt in Minuten statt Stunden, aber
+die letzte Kontrolle bleibt bei dir.
+
+00:03:25.999 --> 00:03:27.633
+Dritte Stufe: Follow-ups.
+
+00:03:27.683 --> 00:03:38.950
+Unbeantwortete Anfragen werden markiert und
+nach drei Tagen freundlich, nach sieben
+Tagen drängender verfolgt — genau die
+Aufgabe, die bei Menschen immer zu kurz
+kommt.
+
+00:03:39.000 --> 00:03:46.495
+Und die Grenze steht fest: Keine
+verbindlichen Zusagen, keine Preise, keine
+Vertragsdetails ohne deine Freigabe.
+
+00:03:47.775 --> 00:03:56.250
+Der Setter-Bot ist der Scharfmacher im
+Vertrieb: Er qualifiziert eingehende
+Anfragen mit wenigen gezielten Fragen — Was
+brauchst du?
+
+00:03:56.300 --> 00:03:56.600
+Wann?
+
+00:03:56.623 --> 00:04:01.029
+Budgetrahmen? — und legt den passenden
+Termin direkt in den Kalender.
+
+00:04:01.079 --> 00:04:07.940
+Rund um die Uhr: Auch um 23 Uhr wird der
+Lead gebucht, der sonst am nächsten Morgen
+woanders gekauft hätte.
+
+00:04:07.990 --> 00:04:17.369
+Über Kanäle hinweg bleibt es dieselbe Logik:
+Website-Chat, LinkedIn-Nachricht, E-Mail,
+WhatsApp — ein Lead, ein Verlauf, keine
+doppelten Anfragen.
+
+00:04:17.419 --> 00:04:23.892
+Aber jetzt die Warnung, die über Erfolg und
+Desaster entscheidet: Outreach skaliert nur
+mit Relevanz.
+
+00:04:23.942 --> 00:04:34.096
+Wer tausend automatisierte Nachrichten ohne
+Personalisierung rausjagt, verbrennt seine
+Mail-Domain, seine LinkedIn-Sichtbarkeit und
+seinen Ruf — gleichzeitig.
+
+00:04:34.146 --> 00:04:39.844
+Besser zehn gut recherchierte, persönlich
+zugeschnittene Kontakte als tausend
+generische.
+
+00:04:39.894 --> 00:04:46.625
+Die Arbeitsteilung bleibt: Der Bot öffnet
+die Tür und wärmt den Kontakt — den
+Abschluss macht der Mensch.
+
+00:04:47.900 --> 00:05:11.180
+Beim Telefon zählt jede Sekunde, und moderne
+Voice-Bots sind überraschend gut: Der
+Inbound-Bot nimmt an, versteht das Anliegen
+— Spracherkennung kommt heute auch mit
+Dialekt und Nebengeräuschen klar — löst
+Standardfälle wie Terminverschiebungen und
+Öffnungszeiten selbst und verbindet
+ansonsten an den richtigen Menschen weiter,
+mit dem Anliegen schon im Protokoll.
+
+00:05:11.230 --> 00:05:21.599
+Beim Outbound gilt Vorsicht: In Deutschland
+ist KI-Kaltakquise bei Privatkunden ohne
+Einwilligung verboten, und auch im B2B
+brauchst du ein mutmaßliches Interesse.
+
+00:05:21.649 --> 00:05:27.799
+Nutze den Kanal für Rückrufe,
+Terminerinnerungen und Bestätigungen — dort
+ist er stark und legal.
+
+00:05:27.849 --> 00:05:40.135
+Technisch entscheidet die Latenz: Liegt die
+Antwortzeit unter anderthalb Sekunden, fühlt
+sich der Anruf natürlich an; darüber fragen
+Anrufer plötzlich, ob da ein Roboter
+spricht, und legen auf.
+
+00:05:40.185 --> 00:05:47.550
+Und der unsichtbare Gewinn: Jeder Anruf
+erzeugt automatisch Transkript,
+Zusammenfassung und nächste Schritte im CRM.
+
+00:05:48.817 --> 00:05:55.106
+Customer Service ist der Bereich mit dem
+klarsten Business Case für Bots, weil sich
+der Nutzen messen lässt.
+
+00:05:55.156 --> 00:05:56.749
+Erste Baustelle: das Ticket.
+
+00:05:56.799 --> 00:06:05.025
+Aus jedem Kanal — Chat, Mail, Telefonanruf —
+wird automatisch ein strukturiertes Ticket
+erzeugt: Kategorie, Priorität, vollständiger
+Verlauf.
+
+00:06:05.075 --> 00:06:12.948
+Damit verschwindet das größte
+Support-Problem, die Zersplitterung: Wer
+früher in drei Postfächern suchte, hat jetzt
+eine Warteschlange.
+
+00:06:12.998 --> 00:06:14.709
+Zweite Baustelle: die Messung.
+
+00:06:14.759 --> 00:06:30.966
+Die Kernzahl heißt Deflection Rate — wie
+viele Anfragen löst der Bot allein, ohne
+Mensch? 30 bis 50 Prozent sind realistisch
+und schon ein großer Hebel; Werbeversprechen
+von 90 Prozent bedeuten fast immer
+frustrierte Kunden, weil der Bot Fälle
+abwürgt, die er nicht lösen kann.
+
+00:06:31.016 --> 00:06:32.903
+Dritte Baustelle: die Eskalation.
+
+00:06:32.953 --> 00:06:39.829
+Übergibt der Bot an einen Menschen, dann mit
+dem kompletten Protokoll — Kategorie,
+bisherige Versuche, Kundenhistorie.
+
+00:06:39.879 --> 00:06:43.057
+Der Supporter startet mit Wissen, nicht mit
+Rückfragen.
+
+00:06:44.317 --> 00:06:47.318
+Jetzt wird es richtig interessant: autonome
+Agenten.
+
+00:06:47.368 --> 00:06:52.481
+Ein Agent unterscheidet sich vom Chatbot
+darin, dass er sich selbst Aufgaben geben
+kann.
+
+00:06:52.531 --> 00:07:01.047
+Konkret: Er schließt einen Auftrag ab, prüft
+sein eigenes Ergebnis, findet eine Lücke —
+und schreibt sich dafür einen neuen Prompt
+an sich selbst.
+
+00:07:01.097 --> 00:07:15.657
+Dazu delegiert er: Der Hauptagent sendet
+Teilaufträge an Sub-Agenten, also
+Kinder-Agenten, die je einen Spezialauftrag
+haben — einer recherchiert, einer prüft
+Fakten, einer schreibt den Entwurf — und er
+sammelt deren Ergebnisse ein und bewertet
+sie.
+
+00:07:15.707 --> 00:07:18.356
+Das ist eine kleine Organisation aus
+Software.
+
+00:07:18.406 --> 00:07:27.567
+Aber hier endet der Charme und beginnt die
+Verantwortung: Jede Selbst-Aktivierung
+braucht ein hartes Limit — maximale
+Iterationen, Budgetdeckel, Zeitfenster.
+
+00:07:27.617 --> 00:07:31.792
+Sonst dreht der Agent in einer Schleife, bei
+der jeder Durchlauf kostet.
+
+00:07:31.842 --> 00:07:39.067
+Und alles wird protokolliert: Du musst
+jederzeit nachvollziehen können, warum der
+Agent welchen Auftrag an wen gesendet hat.
+
+00:07:40.317 --> 00:07:43.707
+Wie wird aus einem reagierenden Bot ein
+arbeitender Bot?
+
+00:07:43.757 --> 00:07:44.628
+Durch eine Uhr.
+
+00:07:44.678 --> 00:07:55.069
+Der Heartbeat ist der Kern: Ein Timer weckt
+den Agenten in festen Abständen — zum
+Beispiel alle dreißig Minuten — und stellt
+ihm eine einzige Frage: Gibt es etwas zu
+tun?
+
+00:07:55.119 --> 00:08:01.273
+Der Agent prüft seine Warteschlange und
+seine Auslöser, arbeitet ab, was da ist,
+oder schläft weiter.
+
+00:08:01.323 --> 00:08:19.576
+Darauf aufbauend die Cron-Routinen, fest
+geplante Aufgaben: Morgens um acht den
+Posteingang sortieren, freitags um vier den
+Wochenbericht vorbereiten, montags die
+offenen Leads nachfassen — das sind die
+Routinen, die im Büro am zuverlässigsten
+laufen, weil der Bot pünktlicher ist als
+jeder Mensch.
+
+00:08:19.626 --> 00:08:27.684
+Daneben stehen die Wake-up-Calls:
+Ereignisse, die den Bot sofort wecken — eine
+neue Mail, ein Webhook, ein fehlgeschlagener
+Auftrag.
+
+00:08:27.734 --> 00:08:36.467
+Die richtige Mischung macht's: Uhr für die
+Regelmäßigkeit, Klingel für das Dringende,
+und eine Beschäftigungsliste, damit nichts
+verloren geht.
+
+00:08:37.733 --> 00:08:45.052
+Guardrails sind der Unterschied zwischen
+einem Bot und einer Risikomaschine, und sie
+bestehen aus drei Instrumenten.
+
+00:08:45.102 --> 00:08:51.913
+Erstens das Budget: Jeder Bot bekommt ein
+monatliches Limit für Token und
+Telefonminuten, mit harten Stopps.
+
+00:08:51.963 --> 00:09:02.014
+Denn der teuerste Bot ist nicht der mit dem
+größten Modell, sondern der, der
+unbeaufsichtigt läuft — eine Schleife kann
+über Nacht ein Jahresbudget verbrennen.
+
+00:09:02.064 --> 00:09:06.969
+Zweitens die Freigabestufen: Lesen darf der
+Bot immer, denn Lesen ist harmlos.
+
+00:09:07.019 --> 00:09:10.399
+Senden, buchen, ändern, zahlen — das nur mit
+Freigabe.
+
+00:09:10.449 --> 00:09:19.737
+In den ersten Wochen bestätigst du jede
+Aktion per Klick; bewährt sich der Bot,
+schaltest du stufenweise frei, bis
+Routinefälle automatisch laufen.
+
+00:09:19.787 --> 00:09:27.932
+Drittens der Schattenbetrieb: Neue Bots
+handeln nicht, sie schreiben nur Entwürfe —
+Mailentwürfe, Ticketvorschläge,
+Anrufskripte.
+
+00:09:27.982 --> 00:09:33.332
+Nach einigen Wochen vergleichst du: Was
+hätte er getan, was hätte er richtig
+gemacht?
+
+00:09:33.382 --> 00:09:34.476
+Dann freischalten.
+
+00:09:34.526 --> 00:09:40.193
+Die Grundregel in einem Satz: Kein Bot ohne
+Verantwortlichen, ohne Budget, ohne
+Protokoll.
+
+00:09:41.483 --> 00:09:43.800
+Drei Fehler machen Bot-Projekte teuer.
+
+00:09:43.850 --> 00:09:45.981
+Der erste: der Bot als Selbstzweck.
+
+00:09:46.031 --> 00:09:53.519
+Teams fangen an mit „Wohin könnten wir einen
+Bot setzen?" statt mit „Welcher Prozess
+frisst bei uns jede Woche Stunden?".
+
+00:09:53.569 --> 00:10:00.248
+Ein Bot auf einen Prozess gesetzt, der gar
+keins ist, verwandelt ein kleines Problem in
+ein automatisiertes.
+
+00:10:00.298 --> 00:10:02.553
+Zuerst der Prozess, dann die Technik.
+
+00:10:02.603 --> 00:10:04.920
+Der zweite Fehler: zu viel auf einmal.
+
+00:10:04.970 --> 00:10:15.200
+Der Bot, der E-Mails beantworten, Termine
+buchen, telefonieren und Reklamationen lösen
+soll, kann nichts davon richtig — und jeder
+Fehler sichtbar auf allen Kanälen.
+
+00:10:15.250 --> 00:10:19.187
+Starte mit einem Kanal, einem Anliegen,
+einer klaren Zielgruppe.
+
+00:10:19.237 --> 00:10:23.299
+Der dritte Fehler ist der tückischste: der
+fehlende Feedback-Loop.
+
+00:10:23.349 --> 00:10:26.414
+Ein Bot wird nicht besser, wenn ihn niemand
+liest.
+
+00:10:26.464 --> 00:10:31.398
+Schau dir wöchentlich die
+Gesprächsprotokolle an: Welche Fragen wusste
+er nicht?
+
+00:10:31.448 --> 00:10:32.707
+Wo brachen Nutzer ab?
+
+00:10:32.757 --> 00:10:34.327
+Wann griff ein Mensch ein?
+
+00:10:34.377 --> 00:10:46.413
+Genau diese Fälle wandern in die
+Wissensbasis — das ist der Unterschied
+zwischen einem Bot, der nach einem Jahr
+clever ist, und einem, der nach einem Jahr
+immer noch dieselben drei Fehler macht.
+
+00:10:47.692 --> 00:10:49.196
+Jetzt du, und zwar klein.
+
+00:10:49.246 --> 00:10:55.848
+Schritt eins: Wähle genau einen Prozess aus
+deinem Alltag — nicht den spannendsten,
+sondern den häufigsten.
+
+00:10:55.898 --> 00:11:07.225
+Kandidaten: die eine Kundenfrage, die du
+jede Woche zehnmal beantwortest;
+Terminbestätigungen, die du händisch
+rausschickst; oder das Sortieren deines
+Posteingangs in vier Kategorien.
+
+00:11:07.275 --> 00:11:13.815
+Schritt zwei: Bau den Mini-Bot — mit
+No-Code-Baukasten oder mit ein bisschen
+Code, ganz nach deinem Stand.
+
+00:11:13.865 --> 00:11:25.813
+Möglichkeiten: eine WhatsApp-Testnummer mit
+einer Automatisierung, ein
+Mail-Autoresponder, der die KI den Entwurf
+schreiben lässt, oder ein einfacher
+Website-Chatbot mit zehn gepflegten Fragen.
+
+00:11:25.863 --> 00:11:30.849
+Wichtig: eine Abbruchbedingung einbauen —
+wenn der Bot unsicher ist, übergibt er.
+
+00:11:30.899 --> 00:11:33.274
+Schritt drei: Miss eine Woche lang mit.
+
+00:11:33.324 --> 00:11:35.325
+Wie viele Anfragen hat er gelöst?
+
+00:11:35.375 --> 00:11:36.755
+Wie viele ging an dich?
+
+00:11:36.805 --> 00:11:37.998
+Was wusste er nicht?
+
+00:11:38.048 --> 00:11:46.702
+Diese drei Zahlen lesen sich in fünf
+Minuten, und sie sagen dir, ob sich der
+Ausbau lohnt — oder ob du den nächsten
+Prozess nehmen solltest.
