@@ -1,0 +1,509 @@
+WEBVTT
+
+00:00:00.400 --> 00:00:03.433
+Willkommen zum Zusatzmodul Reisen und
+Roadtrips mit KI.
+
+00:00:03.483 --> 00:00:10.943
+Die Urlaubsplanung ist einer der ältesten
+Anwendungsfälle für die Websuche — und einer
+der lohnendsten für die neue Generation der
+KI.
+
+00:00:10.993 --> 00:00:20.247
+Denn eine gute Reise braucht genau das, was
+Sprachmodelle mit Websuche gut können: viele
+Quellen zusammenführen, bewerten,
+strukturieren und in einen Plan verwandeln.
+
+00:00:20.297 --> 00:00:36.277
+In dieser Lektion bauen wir das komplett
+durch: erst den eigenen Reiseführer mit
+Regionen und Geheimtipps, dann
+Restaurantreservierungen, Produktsuche und
+Preisvergleich, dann Rezepte aus dem, was
+der Kühlschrank hergibt, und schließlich
+Tutorial-Videos, die die KI für dich
+analysiert.
+
+00:00:36.327 --> 00:00:48.440
+Am Ende schauen wir uns ein echtes
+Fallbeispiel an — einen vollständig
+KI-recherchierten Roadtrip-Guide an der
+kroatischen Adria — und die Fallstricke, die
+du kennen musst, bevor du dich auf Auskünfte
+der KI verlässt.
+
+00:00:49.692 --> 00:00:54.819
+Der Unterschied zwischen einer Blogliste und
+einem echten Reiseführer ist Struktur.
+
+00:00:54.869 --> 00:01:11.535
+Sag der KI nicht „Zeig mir schöne Orte in
+Kroatien", sondern gib ihr ein Aufgabeblatt:
+Gliedere nach Regionen, benenne für jede
+Region den Charakter, liste Highlights und
+echte Geheimtipps getrennt, und hänge
+praktische Infos an — Währung, Reisezeit,
+Buchungshinweise.
+
+00:01:11.585 --> 00:01:16.213
+Der zweite Punkt ist entscheidend: Verlange
+Quellen und ein Recherchedatum.
+
+00:01:16.263 --> 00:01:22.513
+Ein Reiseführer ohne Quellen ist eine
+Meinung; ein Guide mit Quellen und Datum
+kannst du gegenprüfen.
+
+00:01:22.563 --> 00:01:27.004
+Öffnungszeiten, Badeverbote und Grenzregeln
+ändern sich nämlich ständig.
+
+00:01:27.054 --> 00:01:42.846
+Der dritte Punkt sind die praktischen Infos,
+die Laien gerne vergessen: Seit 2023 zahlt
+Kroatien in Euro und ist im Schengenraum,
+Fähren im Juli und August sind schnell
+ausgebucht, und an der Velebit-Küste kann
+der Bura-Wind Brücken und Fähren lahmlegen.
+
+00:01:42.896 --> 00:01:47.462
+Genau solche Details trennen einen nutzbaren
+Guide von einer netten Liste.
+
+00:01:48.733 --> 00:01:53.001
+Schauen wir in den Werkzeugkasten, denn
+Reisethemen sind KI-Alltag.
+
+00:01:53.051 --> 00:01:55.257
+Nummer eins: der Chat mit Websuche.
+
+00:01:55.307 --> 00:02:06.599
+ChatGPT, Gemini, Claude und Perplexity
+suchen heute live im Netz und können aus
+zwanzig Fundstellen einen strukturierten
+Etappenplan machen — mit Quellen, wenn du es
+verlangst.
+
+00:02:06.649 --> 00:02:09.371
+Nummer zwei: Sprach- und Bild-KI unterwegs.
+
+00:02:09.421 --> 00:02:17.491
+Du fotografierst eine Menükarte und bekommst
+sie übersetzt und erklärt, inklusive der
+Frage, was bei Erdnussallergie tabu ist.
+
+00:02:17.541 --> 00:02:19.811
+Nummer drei: Karten und Bewertungen.
+
+00:02:19.861 --> 00:02:29.607
+Statt zweihundert Google-Rezensionen selbst
+zu lesen, fasst du sie zusammenfassen: Was
+loben viele wiederholt, was kritisieren
+dieselben Leute mehrfach?
+
+00:02:29.657 --> 00:02:32.765
+Das Muster interessiert, nicht der
+Einzelmeinung.
+
+00:02:32.815 --> 00:02:35.343
+Nummer vier: Buchungs- und Preisagenten.
+
+00:02:35.393 --> 00:02:44.624
+Preisverläufe für Flüge und Hotels,
+Vergleichsportale und erste Assistenten, die
+selbstständig Verfügbarkeiten prüfen und dir
+Vorschläge machen.
+
+00:02:44.674 --> 00:02:52.873
+Die Automatisierung bucht noch selten selbst
+— aber sie bereitet so gut vor, dass die
+Buchung selbst der schnellste Schritt ist.
+
+00:02:54.150 --> 00:02:56.327
+Jetzt konkret: eine Route planen.
+
+00:02:56.377 --> 00:03:09.149
+Schritt eins ist der Rahmen, und der kommt
+von dir, nicht von der KI: Start, Ziel, wie
+viele Tage, welches Budget, in welchem
+Monat, und ob du gemütlich fährst oder
+Kilometer sammeln willst.
+
+00:03:09.199 --> 00:03:11.916
+Schritt zwei: Etappe für Etappe vorgehen.
+
+00:03:11.966 --> 00:03:21.229
+Frage nicht den ganzen Trip auf einmal,
+sondern je Tag: Fahrzeit von A nach B, eine
+Übernachtungsgegend, ein Highlight und ein
+Geheimtipp.
+
+00:03:21.279 --> 00:03:25.279
+Das hält die Antworten handhabbar und du
+kannst nachsteuern.
+
+00:03:25.329 --> 00:03:28.451
+Schritt drei: deine Einschränkungen laut
+sagen.
+
+00:03:28.501 --> 00:03:36.144
+Die KI hält Regeln, die du nennst — mit
+Kindern, ohne Autobahn, maximal vier Stunden
+am Stück, Vegetarier an Bord.
+
+00:03:36.194 --> 00:03:38.573
+Was du verschweigst, wird ignoriert.
+
+00:03:38.623 --> 00:03:41.880
+Und Schritt vier, der Profi-Schritt:
+gegenprüfen.
+
+00:03:41.930 --> 00:03:47.752
+Fahrzeiten bei Google Maps nachsehen,
+Öffnungszeiten auf der offiziellen Seite
+checken.
+
+00:03:47.802 --> 00:03:55.580
+Reise-KI plant gerne optimistisch — der
+Wasserfall sieht in zwei Stunden Fahrzeit
+erreichbar aus, real sind es vier.
+
+00:03:56.858 --> 00:04:01.027
+Der Restaurantabend ist ein guter Test, wie
+weit KI im Alltag schon ist.
+
+00:04:01.077 --> 00:04:16.555
+Erst das Finden: Sag der KI Küche, Budget,
+Stadtteil und Anlass, und lass dir drei
+Kandidaten mit je einer Zusammenfassung der
+Bewertungen liefern — hunderte Rezensionen
+verdichtet in drei Sätze, mit dem
+wiederkehrenden Kritikpunkt, den niemand
+gerne selbst erlebt.
+
+00:04:16.605 --> 00:04:26.810
+Dann das Prüfen, und das machst du selbst:
+Öffnungszeiten und Karte auf der eigenen
+Website des Restaurants gegenlesen, denn
+Bewertungen und Aggregatoren hinken oft
+hinterher.
+
+00:04:26.860 --> 00:04:28.040
+Dann das Reservieren.
+
+00:04:28.090 --> 00:04:34.837
+Die meisten Restaurants nutzen
+Buchungsdienste, deren Link die KI dir nennt
+— hier legt sie den Tisch für dich frei.
+
+00:04:34.887 --> 00:04:42.045
+Neuerdings gibt es sogar
+Telefon-Assistenten, die das
+Reserviergespräch führen; das ist im Kommen,
+aber noch kein Standard.
+
+00:04:42.095 --> 00:04:49.428
+Und ein Tipp vom Profi: Für beliebte Läden
+in der Hauptsache gilt dasselbe wie für
+Fähren — früh buchen schlägt clever buchen.
+
+00:04:50.692 --> 00:04:57.187
+Produktsuche ist der unterschätzte Bruder
+der Reiseflanierung — und KI macht daraus
+einen vernünftigen Prozess.
+
+00:04:57.237 --> 00:05:07.743
+Erst der Bedarf, und der wird formuliert,
+bevor ein Produktname fällt: Sag nicht „Zeig
+mir Staubsauger X", sondern „Ich wohne im
+Apartment, habe einen Hund, brauche etwas
+Leises".
+
+00:05:07.793 --> 00:05:10.573
+Die KI übersetzt deinen Alltag in
+Anforderungen.
+
+00:05:10.623 --> 00:05:19.300
+Dann das Vergleichen: Lass dir aus Tests und
+Bewertungen eine Tabelle bauen — drei bis
+fünf Modelle, Stärken, Schwächen, für wen
+sich welches lohnt.
+
+00:05:19.350 --> 00:05:28.794
+Dabei Fakes im Blick behalten: Wenn ein
+Produkt plötzlich Dutzende
+Fünf-Sterne-Rezensionen innerhalb weniger
+Tage sammelt, riecht das nach gekauften
+Bewertungen.
+
+00:05:28.844 --> 00:05:33.630
+Frage deshalb gezielt nach Kritik — eine
+ehrliche Auswertung nennt auch Schwächen.
+
+00:05:33.680 --> 00:05:37.168
+Und der letzte Schritt spart richtig Geld:
+der Preisverlauf.
+
+00:05:37.218 --> 00:05:46.072
+Portale wie idealo zeigen die Preishistorie,
+und oft ist der angebliche Rabatt einfach
+nur der alte Preis, der nach einem
+künstlichen Hoch zurückkommt.
+
+00:05:47.358 --> 00:05:51.948
+Das Googeln selbst hat sich verändert, und
+das lohnt sich bewusst zu machen.
+
+00:05:51.998 --> 00:05:57.383
+Klassisch: Suchbegriffe eintippen, zehn
+blaue Links, selbst lesen, selbst
+zusammenfassen.
+
+00:05:57.433 --> 00:06:09.472
+Mit KI: Du stellst die Frage im ganzen Satz
+— „Welche Region an der kroatischen Küste
+passt zu Familien mit Kleinkind im Juni?" —
+und bekommst eine Antwort im Satz, oft mit
+Vergleich und Empfehlung.
+
+00:06:09.522 --> 00:06:16.799
+Die Suchmaschinen bauen das ein, Perplexity
+und ChatGPT-Suche sind darauf gebaut, und
+die Antwort kommt mit Fundstellen.
+
+00:06:16.849 --> 00:06:25.591
+Genau da liegt der entscheidende Punkt: Bei
+wichtigen Entscheidungen — Buchung,
+Gesundheit, Geld — öffnest du die Quellen
+und liest selbst nach.
+
+00:06:25.641 --> 00:06:29.316
+Die KI fasst zusammen, aber die
+Verantwortung bleibt bei dir.
+
+00:06:29.366 --> 00:06:31.636
+Der zweite Vorteil ist das Nachfragen.
+
+00:06:31.686 --> 00:06:41.406
+Der Chat kennt den Kontext, du musst nicht
+neu formulieren: „da ist es mir zu
+touristisch, was weiter südlich?" — und die
+Suche läuft im selben Gespräch weiter.
+
+00:06:41.456 --> 00:06:45.008
+So entsteht Recherche im Dialog statt im
+Suchbegriff-Raten.
+
+00:06:46.275 --> 00:06:49.533
+Rezepte sind der Alltagsfall, in dem die
+Bild-KI glänzt.
+
+00:06:49.583 --> 00:06:56.209
+Du machst ein Foto vom offenen Kühlschrank,
+und die KI erkennt, was da ist — Feta,
+Zucchini, Eier, ein Rest Reis.
+
+00:06:56.259 --> 00:07:02.885
+Dann kommt dein Auftrag mit den Regeln:
+vegetarisch, in dreißig Minuten, nur eine
+Pfanne, kein Mehl mehr im Haus.
+
+00:07:02.935 --> 00:07:09.148
+Zurück kommt meist nicht ein Rezept, sondern
+zwei bis drei Optionen mit
+Schwierigkeitsgrad und Zeitangabe.
+
+00:07:09.198 --> 00:07:20.373
+Die Veredelung ist der eigentliche Gewinn:
+Portionsgrößen auf vier Personen
+hochrechnen, Einkaufsliste nur für das, was
+fehlt, und die Frage an den Chat: Was koche
+ich morgen aus den Resten?
+
+00:07:20.423 --> 00:07:23.918
+So entsteht aus einem Kühlschrank eine
+kleine Wochenplanung.
+
+00:07:23.968 --> 00:07:27.994
+Und der Profi-Hinweis bleibt wichtig: Die KI
+kennt deinen Herd nicht.
+
+00:07:28.044 --> 00:07:34.729
+Garzeiten und Mengenangaben sind
+Erfahrungswerte aus dem Netz — prüfe sie mit
+Verstand, besonders beim ersten Mal.
+
+00:07:34.779 --> 00:07:38.865
+Ein Thermometer und gesunder
+Menschenverstand ersetzen jede KI-Angabe.
+
+00:07:40.150 --> 00:07:46.540
+Tutorial-Videos sind Goldmine und Zeitfalle
+zugleich — zehn Videos von je zwanzig
+Minuten für eine Excel-Frage.
+
+00:07:46.590 --> 00:07:48.745
+KI ändert das Spiel in drei Schritten.
+
+00:07:48.795 --> 00:07:59.711
+Erst das präzise Suchen: Frage nicht nach
+einem Thema, sondern nach Eigenschaften —
+„bestes deutschsprachiges
+Einsteiger-Tutorial zu Pivottabellen, unter
+fünfzehn Minuten, mit Übungsdatei".
+
+00:07:59.761 --> 00:08:14.855
+Dann der Transkript-Trick, und der ist der
+eigentliche Hebel: Bei YouTube bekommst du
+zu fast jedem Video das Transkript, kopierst
+es in die KI und lässt zusammenfassen — die
+KI baut dir daraus Kapitel mit Zeitmarken,
+ohne dass du ein einziges Mal Play drückst.
+
+00:08:14.905 --> 00:08:24.602
+Dann kannst du im Video nachfragen: „Erklärt
+der Autor das Vertauschen von Spalten, und
+ab welcher Minute?" — die Antwort kommt mit
+Zeitstempel, du springst direkt hin.
+
+00:08:24.652 --> 00:08:27.677
+Und der Profi-Schritt: zwei Videos
+gegenlesen lassen.
+
+00:08:27.727 --> 00:08:35.510
+Die KI zeigt dir, was nur Video A erklärt,
+wo sich die Erklären widersprechen — so
+findest du die Wahrheit zwischen zwei
+Lehrmeinungen.
+
+00:08:38.983 --> 00:08:45.135
+Jetzt der ernste Teil, denn im Reisen kostet
+eine Halluzination echtes Geld oder den
+ganzen Tag.
+
+00:08:45.185 --> 00:08:47.009
+Punkt eins: erfundene Fakten.
+
+00:08:47.059 --> 00:08:54.181
+Öffnungszeiten, Eintrittspreise, Fährzeiten
+— die KI kann sie erfinden, und sie klingen
+dann perfekt plausibel.
+
+00:08:54.231 --> 00:08:57.863
+Regel: Eine Zahl, die du buchst, prüfst du
+an der Quelle.
+
+00:08:57.913 --> 00:08:59.737
+Punkt zwei: veraltete Regeln.
+
+00:08:59.787 --> 00:09:14.532
+Jedes Modell hat einen Wissensstichtag, und
+Reiseregeln ändern sich gern — Kroatien ist
+seit 2023 im Schengenraum, Baden im
+Krka-Nationalpark ist seit 2021 an einigen
+Stellen verboten, Maut und Visa-Regeln
+drehen sich regelmäßig.
+
+00:09:14.582 --> 00:09:18.796
+Frage deshalb mit Websuche und schau auf das
+Datum der Fundstelle.
+
+00:09:18.846 --> 00:09:29.069
+Punkt drei ist die Arbeitsverteilung, die
+dich sicher macht: Die KI recherchiert,
+plant und vergleicht — aber das
+Verbindliche, die Buchung, machtst du
+selbst.
+
+00:09:29.119 --> 00:09:35.530
+Und speichere Belege: Screenshot der
+Buchungsbestätigung, der Öffnungszeiten, der
+Stornobedingungen.
+
+00:09:35.580 --> 00:09:41.603
+Wenn vor Ort etwas schiefgeht, entscheidet
+der Beleg, nicht die Erinnerung an den
+Chatverlauf.
+
+00:09:42.858 --> 00:09:53.192
+Zum Abschluss das Fallbeispiel, an dem du
+alles dieser Lektion wiederfindest: ein
+vollständig KI-recherchiertes
+Reiseführer-Dokument an der kroatischen
+Adria.
+
+00:09:53.242 --> 00:10:13.959
+Die Struktur folgt genau dem, was wir
+besprochen haben: fünf Regionen mit eigenem
+Charakter — das venezianische Istrien mit
+der Römerarena in Pula, der Kvarner mit
+Habsburger-Eleganz, Norddalmatien mit Zadar
+und den Kornaten, Mitteldalmatien mit Split,
+Hvar und Vis, und als Finale Dubrovnik mit
+den Mauern von Ston.
+
+00:10:14.009 --> 00:10:23.816
+Jede Region bekommt Highlights und bewusst
+getrennte Geheimtipps — das Kap Kamenjak,
+die Sakarun-Bucht auf Dugi Otok, den
+Nugal-Beach hinter Makarska.
+
+00:10:23.866 --> 00:10:42.743
+Der Guide nennt Quellen und Recherchedatum,
+und im Praxis-Block stehen die Dinge, die
+Laien überspringen: Euro und Schengen seit
+2023, Juni und September als Reisezeit-Tipp,
+Jadrolinija-Fähren im Juli und August
+vorreservieren, und die Warnung vor dem
+Bura-Wind, der Brücken sperren kann.
+
+00:10:42.793 --> 00:10:48.658
+Das ist der Maßstab: aus Chatverläufen ein
+Dokument bauen, das man auf die Reise
+mitnimmt.
+
+00:10:49.942 --> 00:10:54.497
+Jetzt du — und zwar mit einem echten
+Ausflug, nicht mit einem Fantasieziel.
+
+00:10:54.547 --> 00:11:00.453
+Schritt eins: Formuliere den Rahmen deiner
+nächsten Reise, groß oder klein,
+Wochenendtrip genügt.
+
+00:11:00.503 --> 00:11:10.769
+Ziel, Dauer, Budget, Reisemonat, wer
+mitkommt — und drei feste Regeln, zum
+Beispiel: maximal drei Stunden Fahrt am
+Stück, kein Buchungszwang, ein Museum muss
+drin sein.
+
+00:11:10.819 --> 00:11:17.524
+Schritt zwei: Lass die KI drei Varianten
+planen, je Etappe mit Fahrzeit, einem
+Highlight und einem Geheimtipp.
+
+00:11:17.574 --> 00:11:26.734
+Vergleiche die Varianten, wähle eine — und
+prüfe dann zwei Angaben an der Quelle: eine
+Fahrzeit bei Maps, eine Öffnungszeit auf der
+offiziellen Seite.
+
+00:11:26.784 --> 00:11:30.111
+Genau dieses Nachprüfen ist die Übung, nicht
+der Luxus.
+
+00:11:30.161 --> 00:11:38.892
+Schritt drei: Verdichte den besten Entwurf
+in einen einseitigen Guide mit praktischem
+Block — Anreise, wo buchen, und ein
+Ersatzplan bei Regen.
+
+00:11:38.942 --> 00:11:49.822
+Wenn du diesen Dreiklang einmal
+durchgespielt hast, Rahmen, Varianten,
+Gegenprüfung, hast du den Workflow, der aus
+der KI einen Reisebegleiter macht statt
+einen Antwortautomaten.
