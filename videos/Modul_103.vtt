@@ -1,0 +1,122 @@
+WEBVTT
+
+00:00:00.400 --> 00:00:05.878
+Le Chat heißt seit 2026 Vibe; du findest es
+weiter unter chat.mistral.ai.
+
+00:00:05.928 --> 00:00:09.816
+Du lernst Vibe Chat, Vibe Work und Vibe Code
+kennen.
+
+00:00:09.866 --> 00:00:12.770
+Alle Übungen verwenden erfundene Daten.
+
+00:00:16.233 --> 00:00:18.159
+Der Start hat vier Schritte.
+
+00:00:18.209 --> 00:00:20.983
+Öffne chat.mistral.ai und melde dich an.
+
+00:00:21.033 --> 00:00:24.723
+Starte in Vibe Chat einen kleinen erfundenen
+Auftrag.
+
+00:00:24.773 --> 00:00:26.488
+Sichere deinen Git-Stand.
+
+00:00:26.538 --> 00:00:35.734
+Für Vibe Code installierst du die
+VS-Code-Erweiterung oder das Terminal-Tool;
+die aktuelle Konto-Einrichtung prüfst du in
+der Doku.
+
+00:00:35.784 --> 00:00:39.263
+Vor dem ersten Code-Auftrag stellst du auf
+Ask um.
+
+00:00:40.525 --> 00:00:44.615
+Vibe Chat eignet sich für Fragen, Texte und
+Büroaufgaben.
+
+00:00:44.665 --> 00:00:48.101
+Vibe Work übernimmt mehrstufige
+Arbeitsaufgaben.
+
+00:00:48.151 --> 00:00:50.716
+Vibe Code arbeitet im Projektordner.
+
+00:00:50.766 --> 00:01:01.756
+Im Web gehst du über das Admin-Panel unter
+Manage, dann Vibe, dann Privacy; in der
+Mobil-App findest du die Einstellung unter
+Data und Account Controls.
+
+00:01:01.806 --> 00:01:05.605
+Schalte das Training mit deinen Daten bei
+Bedarf aus.
+
+00:01:06.858 --> 00:01:11.627
+In Vibe Chat nennst du Ziel, Material und
+Ergebnis in einer Nachricht.
+
+00:01:11.677 --> 00:01:16.171
+Bei Vibe Work legst du Aufgabe, Grenzen und
+Fertig-Kriterium fest.
+
+00:01:16.221 --> 00:01:21.128
+Kontrolliere danach Ergebnis und jede Aktion
+in verbundenen Apps selbst.
+
+00:01:22.400 --> 00:01:26.348
+Vibe Chat ist für Gespräche, Texte und erste
+Entwürfe gedacht.
+
+00:01:26.398 --> 00:01:30.410
+Vibe Code arbeitet im Terminal oder in der
+VS-Code-Erweiterung.
+
+00:01:30.460 --> 00:01:36.600
+Dort sind Tests und Freigaben besonders
+wichtig, weil der Agent Dateien und Befehle
+nutzen kann.
+
+00:01:37.858 --> 00:01:40.318
+Vibe Code startet mit Accept Edits.
+
+00:01:40.368 --> 00:01:45.338
+Stelle vor dem ersten Code-Auftrag auf Ask
+um und prüfe jede Änderung.
+
+00:01:45.388 --> 00:01:48.924
+Auto Approve nur in einer abgeschotteten
+Umgebung.
+
+00:01:48.974 --> 00:01:52.008
+Zugangsdaten gehören nie in Code oder Logs.
+
+00:01:53.275 --> 00:01:57.384
+Das Mistral-Handbuch erklärt Vibe, Freigaben
+und typische Fehler.
+
+00:01:57.434 --> 00:02:04.358
+In der Prompt-Bibliothek findest du Code
+erklären lassen, Kontextdokument anlegen und
+Weiterbauen mit der KI.
+
+00:02:04.408 --> 00:02:07.045
+Passe die Platzhalter an deine Aufgabe an.
+
+00:02:08.317 --> 00:02:08.835
+Jetzt du.
+
+00:02:08.885 --> 00:02:13.312
+Melde dich an und starte in Vibe Chat einen
+kleinen erfundenen Auftrag.
+
+00:02:13.362 --> 00:02:18.042
+Sichere den Projektstand und stelle vor dem
+ersten Code-Auftrag auf Ask um.
+
+00:02:18.092 --> 00:02:22.457
+Lass dir den Unterschied und den Test
+ausgeben und prüfe beide selbst.

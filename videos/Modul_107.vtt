@@ -1,0 +1,316 @@
+WEBVTT
+
+00:00:00.400 --> 00:00:03.686
+In dieser Einheit geht es um offene und
+lokale Modelle.
+
+00:00:03.736 --> 00:00:11.146
+Du erfährst, was offen wirklich bedeutet,
+wie du ein Modell holst, lokal startest und
+in deine Coding-Werkzeuge einbindest.
+
+00:00:11.196 --> 00:00:15.330
+Du lernst die Grenzen kennen: Lizenz,
+Speicherbedarf und Datenschutz.
+
+00:00:15.380 --> 00:00:19.576
+Wir gehen Schritt für Schritt vor und jeder
+Begriff wird kurz erklärt.
+
+00:00:19.626 --> 00:00:25.580
+Am Ende testest du ein eigenes Modell auf
+deinem Rechner und vergleichst es mit einem
+Cloud-Modell.
+
+00:00:26.858 --> 00:00:30.876
+Ein Modell mit veröffentlichten Gewichten
+heißt Open Weights.
+
+00:00:30.926 --> 00:00:34.011
+Gewichte sind die gelernten Zahlen des
+Modells.
+
+00:00:34.061 --> 00:00:47.082
+Open Source AI nach der Definition der Open
+Source Initiative braucht mehr: neben den
+Gewichten den vollständigen Code für
+Training und Ausführung sowie ausreichende
+Angaben zu den Trainingsdaten.
+
+00:00:47.132 --> 00:00:54.152
+Die OSI verlangt vier Freiheiten: nutzen,
+untersuchen, verändern und weitergeben,
+jeweils für jeden Zweck.
+
+00:00:54.202 --> 00:00:58.687
+Merke dir: Offen allein sagt nichts über
+deine erlaubte Nutzung aus.
+
+00:00:58.737 --> 00:01:02.288
+Lies im Zweifel die Lizenz, bevor du ein
+Modell nutzt.
+
+00:01:03.567 --> 00:01:06.906
+Die Lizenz entscheidet, nicht der
+Modellname.
+
+00:01:06.956 --> 00:01:15.341
+Innerhalb derselben Familie können Modelle
+mit Apache 2.0 und Modelle mit eigenen
+Klauseln nebeneinander stehen.
+
+00:01:15.391 --> 00:01:18.880
+Apache 2.0 und MIT erlauben eine weite
+Nutzung.
+
+00:01:18.930 --> 00:01:23.474
+Community-Lizenzen setzen Nutzer-, Umsatz-
+oder Namensregeln.
+
+00:01:23.524 --> 00:01:26.712
+Non-Production-Lizenzen erlauben nur Tests.
+
+00:01:26.762 --> 00:01:40.720
+Ein Beispiel: Für multimodale
+Llama-4-Modelle werden die Lizenzrechte an
+Personen mit Wohnsitz oder Firmen mit
+Hauptsitz in der EU nicht gewährt, Endnutzer
+fertiger Produkte ausgenommen.
+
+00:01:40.770 --> 00:01:42.226
+Stand Dezember 2026.
+
+00:01:42.276 --> 00:01:45.766
+Prüfe deshalb die Lizenz jedes Modells
+einzeln.
+
+00:01:45.816 --> 00:01:49.757
+Ein Blick auf die Modellkarte spart dir
+später Ärger.
+
+00:01:51.025 --> 00:01:55.644
+Die Modellkarte ist die Beschreibungsdatei
+eines Modells mit Metadaten.
+
+00:01:55.694 --> 00:01:57.354
+Prüfe sie in fünf Blicken.
+
+00:01:57.404 --> 00:02:03.996
+Erst den Herausgeber über das offizielle
+Konto und das Feld base model, denn es
+kursieren Re-Uploads.
+
+00:02:04.046 --> 00:02:11.690
+Dann das Lizenz-Feld und einen Hinweis auf
+gated Modelle, bei denen deine Anmeldung
+Daten an die Autoren übermittelt.
+
+00:02:11.740 --> 00:02:14.517
+Danach Größe, Kontext und Hardwarehinweise.
+
+00:02:14.567 --> 00:02:23.395
+Zum Schluss das Dateiformat: safetensors
+oder GGUF sind die sichere Wahl, pickle aus
+unbekannter Quelle kann beim Laden Code
+ausführen.
+
+00:02:24.650 --> 00:02:32.411
+Es gibt zwei wichtige Dateiformate.
+safetensors speichert Tensoren sicher und
+wird für Transformers und vLLM genutzt.
+
+00:02:32.461 --> 00:02:41.223
+GGUF ist ein Binärformat für schnelles
+Laden, eine Datei mit Modell und
+Beschreibung, die Ollama, LM Studio und
+llama.cpp verwenden.
+
+00:02:41.273 --> 00:02:45.695
+Bei der Quantisierung speichert man jedes
+Gewicht mit weniger Bits.
+
+00:02:45.745 --> 00:02:48.633
+Das Modell wird kleiner und etwas ungenauer.
+
+00:02:48.683 --> 00:02:50.969
+Q4 heißt rund vier Bit pro Gewicht.
+
+00:02:51.019 --> 00:02:55.576
+Der Standard beim Laden von Hugging Face
+direkt in Ollama ist Q4 K M.
+
+00:02:55.626 --> 00:02:59.781
+Höhere Stufen wie Q8 sind genauer, brauchen
+aber mehr Speicher.
+
+00:02:59.831 --> 00:03:03.720
+Pickle-Dateien können beim Laden beliebigen
+Code ausführen.
+
+00:03:04.983 --> 00:03:09.929
+Ob ein Modell in deinen Speicher passt,
+schätzt du mit einer Faustformel ab.
+
+00:03:09.979 --> 00:03:20.709
+Sie ist keine Herstellerangabe, sondern eine
+eigene Überschlagsrechnung: Milliarden
+Parameter mal Bits pro Gewicht durch acht
+ergibt die Gigabytes für die Gewichte.
+
+00:03:20.759 --> 00:03:23.930
+Dazu kommen Kontext, Programm und
+Betriebssystem.
+
+00:03:23.980 --> 00:03:31.489
+Beispiel: Gemma 4 mit zwölf Milliarden
+Parametern in Q4 braucht laut Google etwa
+6,7 Gigabyte, Stand Dezember 2026.
+
+00:03:31.539 --> 00:03:37.799
+Auf einem Laptop mit zwölf Gigabyte
+Arbeitsspeicher passen kleine Modelle,
+größere werden knapp.
+
+00:03:37.849 --> 00:03:41.283
+Die Geschwindigkeit misst du auf deinem
+Gerät selbst.
+
+00:03:42.567 --> 00:03:46.403
+Für den lokalen Betrieb hast du vier
+Werkzeuge zur Wahl.
+
+00:03:46.453 --> 00:03:55.561
+Ollama bringt Terminal und App für Windows,
+Mac und Linux mit und stellt eine
+OpenAI-kompatible Schnittstelle auf Port
+11434 bereit.
+
+00:03:55.611 --> 00:04:14.087
+LM Studio punktet mit einer grafischen
+Oberfläche, braucht aber einen Prozessor mit
+AVX2 und bietet die API auf Port 1234.
+llama.cpp ist die Basis-Engine für
+GGUF-Modelle mit maximaler Kontrolle. vLLM
+ist für Linux-Server mit GPU gedacht und
+nichts für deinen Laptop.
+
+00:04:15.358 --> 00:04:19.245
+Der erste Start mit Ollama unter Windows
+geht in wenigen Schritten.
+
+00:04:19.295 --> 00:04:26.474
+Zuerst installierst du das Programm per
+PowerShell, indem du das Installationsskript
+von der Ollama-Seite direkt ausführst.
+
+00:04:26.524 --> 00:04:32.351
+Danach lädst du mit dem Befehl ollama pull
+ein Modell herunter und startest den Chat
+mit ollama run.
+
+00:04:32.401 --> 00:04:37.875
+Mit ollama ps prüfst du, ob dein Modell auf
+der Grafikhardware oder auf dem Prozessor
+rechnet.
+
+00:04:37.925 --> 00:04:43.928
+Den Kontext stellst du in der App per Regler
+ein oder mit der Umgebungsvariablen OLLAMA
+CONTEXT LENGTH.
+
+00:04:45.192 --> 00:04:49.764
+Lokale Modelle bindest du wie eine Cloud-API
+in deine Werkzeuge ein.
+
+00:04:49.814 --> 00:04:55.881
+Ollama stellt eine OpenAI-kompatible
+Schnittstelle bereit: localhost, Port 11434,
+Pfad v1.
+
+00:04:55.931 --> 00:04:58.531
+Der API-Schlüssel wird lokal ignoriert.
+
+00:04:58.581 --> 00:05:02.474
+Continue und Cline nutzt du in VS Code,
+Aider im Terminal.
+
+00:05:02.524 --> 00:05:10.901
+Claude Code und Codex CLI startest du mit
+dem Befehl ollama launch, Mistral Vibe nutzt
+jede OpenAI-kompatible Schnittstelle.
+
+00:05:10.951 --> 00:05:15.591
+Kontext ist die Textmenge in Tokens, die das
+Modell auf einmal sieht.
+
+00:05:15.641 --> 00:05:25.922
+Ollama empfiehlt für Coding-Agenten
+mindestens 64.000 Tokens Kontext und
+Tool-Unterstützung, denn ein zu kleiner
+Kontext schneidet lange Texte still ab.
+
+00:05:27.192 --> 00:05:32.084
+Lokaler Betrieb stärkt deinen Datenschutz,
+ersetzt aber keine Rechtsprüfung.
+
+00:05:32.134 --> 00:05:38.326
+Lokal heißt: Deine Prompts verlassen den
+Rechner nicht, die Verarbeitung läuft auf
+deinem Gerät.
+
+00:05:38.376 --> 00:05:43.137
+Pass auf bei Modellen mit Cloud-Tag: Sie
+laufen auf Servern des Anbieters.
+
+00:05:43.187 --> 00:05:50.095
+Du schaltest sie ab, indem du die
+Umgebungsvariable OLLAMA NO CLOUD auf eins
+setzt und Ollama neu startest.
+
+00:05:50.145 --> 00:05:55.426
+Ollama lauscht standardmäßig nur auf deinem
+Rechner, ändere das nicht ohne Schutz.
+
+00:05:55.476 --> 00:06:02.189
+Cisco fand 2025 per Shodan 1.139 offen
+erreichbare Ollama-Server, 214 davon mit
+Modellen ohne Anmeldung.
+
+00:06:02.239 --> 00:06:10.511
+Denk außerdem an die
+Datenschutz-Grundverordnung: Die Pflichten
+bleiben auch lokal bestehen, wie die
+Datenschutzkonferenz am 17.
+
+00:06:10.561 --> 00:06:12.072
+Oktober 2025 betont hat.
+
+00:06:13.358 --> 00:06:13.912
+Jetzt du.
+
+00:06:13.962 --> 00:06:20.225
+Nimm dir ein Modell vor und prüfe zuerst die
+Modellkarte: Herausgeber, Lizenz und
+Dateiformat.
+
+00:06:20.275 --> 00:06:23.248
+Notiere die Lizenz, denn sie gilt pro
+Modell.
+
+00:06:23.298 --> 00:06:30.702
+Lade danach ein kleines Modell herunter und
+prüfe mit ollama ps, ob es auf
+Grafikhardware oder Prozessor läuft.
+
+00:06:30.752 --> 00:06:38.426
+Gib fünf Alltagsaufgaben ein, etwa E-Mails
+kürzen oder eine Tabelle erklären, und
+bewerte jede Antwort von 1 bis 3.
+
+00:06:38.476 --> 00:06:42.254
+Notiere Modell-Tag, Quantisierung, Kontext
+und das Datum.
+
+00:06:42.304 --> 00:06:47.828
+Stelle zum Schluss dieselben Aufgaben einem
+Cloud-Modell und vergleiche die Punkte.

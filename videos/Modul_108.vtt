@@ -1,0 +1,428 @@
+WEBVTT
+
+00:00:00.400 --> 00:00:03.803
+Du arbeitest mit einem Agenten, der Code
+schnell liefert.
+
+00:00:03.853 --> 00:00:08.043
+Aber ein Code, der fertig aussieht, ist noch
+kein Beweis für Qualität.
+
+00:00:08.093 --> 00:00:13.252
+Du brauchst deshalb ein Sicherheitsnetz aus
+Tests, kleinen Umbauten und Dokumentation.
+
+00:00:13.302 --> 00:00:17.372
+Tests zeigen dir mit einem klaren Ergebnis,
+ob ein Verhalten stimmt.
+
+00:00:17.422 --> 00:00:21.491
+Kleine Umbauten verbessern den Aufbau, ohne
+das Verhalten zu ändern.
+
+00:00:21.541 --> 00:00:26.761
+Dokumentation hält Zweck, Befehle und
+Entscheidungen für dich und für den Agenten
+fest.
+
+00:00:26.811 --> 00:00:33.969
+Dein Auftrag lautet daher, dem Agenten eine
+Prüfung zu geben, die ihm sagt, ob etwas
+bestanden oder fehlgeschlagen ist.
+
+00:00:34.019 --> 00:00:38.270
+Du behältst die Entscheidung, welche
+Änderung wirklich übernommen wird.
+
+00:00:39.525 --> 00:00:44.252
+Ein guter Test prüft das Verhalten einer
+Funktion, nicht ihren inneren Aufbau.
+
+00:00:44.302 --> 00:00:49.089
+Du gibst eine Eingabe vor und sagst, welches
+Ergebnis die Anforderung erwartet.
+
+00:00:49.139 --> 00:00:53.131
+Mindestens eine Assertion muss dieses
+Ergebnis tatsächlich prüfen.
+
+00:00:53.181 --> 00:00:57.479
+Ein Test ohne Assertion kann grün bleiben,
+obwohl nichts geprüft wurde.
+
+00:00:57.529 --> 00:01:01.031
+Prüfe außerdem, ob der Test bei falschem
+Code fehlschlägt.
+
+00:01:01.081 --> 00:01:05.134
+Kopiere nicht einfach die aktuelle Ausgabe
+des Codes als Erwartung.
+
+00:01:05.184 --> 00:01:09.726
+Sonst übernimmst du einen möglichen Fehler
+und verlierst die Doppelprüfung.
+
+00:01:09.776 --> 00:01:12.850
+Der Erwartungswert muss aus der Anforderung
+kommen.
+
+00:01:12.900 --> 00:01:17.075
+So wird der Test zu einem verlässlichen
+Gegenbeweis für deine Arbeit.
+
+00:01:18.358 --> 00:01:23.553
+Die Grundlagen von pytest kennst du schon
+aus den Coding-Modulen dieses Kurses.
+
+00:01:23.603 --> 00:01:26.275
+Hier geht es darum, KI-Tests abzusichern.
+
+00:01:26.325 --> 00:01:34.308
+Der Agent soll zuerst eine Testliste
+erstellen und dir zeigen, welche
+Normalfälle, Grenzfälle und Fehlerfälle er
+abdeckt.
+
+00:01:34.358 --> 00:01:36.898
+Danach lässt du genau einen Test bauen.
+
+00:01:36.948 --> 00:01:42.873
+Achte auf die Benennung der Testdatei und
+der Testfunktion sowie auf eine echte
+Assertion.
+
+00:01:42.923 --> 00:01:47.122
+Für den Fehlerfall verwendest du die
+Ausnahmeprüfung von pytest.
+
+00:01:47.172 --> 00:01:50.375
+Der Beispielcode auf der Folie zeigt beide
+Fälle.
+
+00:01:50.425 --> 00:01:55.421
+Du prüfst den Import und die Anforderung
+selbst, bevor du den Test startest.
+
+00:01:55.471 --> 00:02:01.728
+Lass dir danach die Ausgabe zeigen und
+übernimm keine grüne Meldung ohne
+kontrollierte Ausgabe.
+
+00:02:02.983 --> 00:02:07.537
+Testgetriebene Entwicklung, kurz TDD, gibt
+dir eine klare Reihenfolge.
+
+00:02:07.587 --> 00:02:11.615
+Lass den Agenten die Testliste schreiben und
+prüfe sie selbst.
+
+00:02:11.665 --> 00:02:16.745
+Wähle genau einen Eintrag und lass einen
+konkreten, lauffähigen Test erzeugen.
+
+00:02:16.795 --> 00:02:21.743
+Bestätige, dass dieser Test rot ist, und
+sichere den Stand mit einem Commit.
+
+00:02:21.793 --> 00:02:26.873
+Der Agent ändert nun den Code, bis dieser
+und alle bisherigen Tests grün sind.
+
+00:02:26.923 --> 00:02:29.899
+Er soll die Testdateien dabei nicht
+verändern.
+
+00:02:29.949 --> 00:02:34.634
+Nach einem grünen Lauf darfst du optional
+die Implementierung aufräumen.
+
+00:02:34.684 --> 00:02:38.054
+Erst danach gehst du zum nächsten Eintrag
+der Liste.
+
+00:02:38.104 --> 00:02:42.724
+So vermischst du Test erstellen, Code
+reparieren und Refactoring nicht.
+
+00:02:42.774 --> 00:02:48.643
+Einen gefundenen Bug hältst du ebenso mit
+einem Test fest, wie im Debugging-Modul
+gezeigt.
+
+00:02:49.900 --> 00:02:52.313
+Im Web verwendest du Vitest oder Jest.
+
+00:02:52.363 --> 00:02:59.052
+Bei Vitest kontrollierst du den Dateinamen
+und startest für einen einmaligen Lauf den
+Befehl vitest run.
+
+00:02:59.102 --> 00:03:05.532
+Die Assertion-Prüfung von Vitest hilft dir
+gegen Tests, die ohne ausgeführte Assertion
+grün bleiben.
+
+00:03:05.582 --> 00:03:08.319
+Bei rejects und resolves ist await Pflicht.
+
+00:03:08.369 --> 00:03:13.892
+Der Beispielcode auf der Folie zeigt diese
+Regeln mit einer asynchronen Fehlerprüfung.
+
+00:03:13.942 --> 00:03:20.178
+Du prüfst, ob der Test wirklich eine
+Assertion ausführt und ob der erwartete
+Fehler erkannt wird.
+
+00:03:20.228 --> 00:03:27.760
+Bei Jest mit TypeScript über Babel werden
+keine Typen geprüft, dafür lässt du den
+TypeScript-Compiler separat laufen.
+
+00:03:29.025 --> 00:03:31.393
+Bei KI-Tests gibt es vier typische Fallen.
+
+00:03:31.443 --> 00:03:39.051
+Erstens bleibt ein Test immer grün, wenn er
+keine Assertion hat oder die Assertion in
+einem Callback steckt, der nie aufgerufen
+wird.
+
+00:03:39.101 --> 00:03:44.808
+Zweitens wird die Ist-Ausgabe als Erwartung
+kopiert, dann prüft der Test den vorhandenen
+Fehler mit.
+
+00:03:44.858 --> 00:03:49.644
+Drittens kann der Agent eine Funktion oder
+ein Paket importieren, das es nicht gibt.
+
+00:03:49.694 --> 00:03:53.502
+Viertens verändert der Agent den Test statt
+den Code zu reparieren.
+
+00:03:53.552 --> 00:04:02.253
+Gegen den ersten Fall hilft die
+Assertion-Prüfung von Vitest, gegen den
+zweiten eine Erwartung aus der Anforderung,
+gegen den dritten ein echter Import.
+
+00:04:02.303 --> 00:04:07.032
+Gegen den vierten sperrst du Testdateien für
+den Auftrag oder prüfst den Test-Diff.
+
+00:04:07.082 --> 00:04:11.465
+So verhinderst du, dass eine grüne Meldung
+nur scheinbare Sicherheit erzeugt.
+
+00:04:12.733 --> 00:04:19.062
+Die Testabdeckung hilft dir, ungetestete
+Stellen zu finden, beweist aber nicht, dass
+deine Tests gut sind.
+
+00:04:19.112 --> 00:04:22.612
+Die Zeilenabdeckung zeigt, welche Zeilen
+ausgeführt wurden.
+
+00:04:22.662 --> 00:04:28.148
+Die Zweigabdeckung prüft zusätzlich, ob du
+beide Richtungen einer Verzweigung genommen
+hast.
+
+00:04:28.198 --> 00:04:33.083
+Eine Bedingung kann also ausgeführt sein,
+ohne dass der andere Weg getestet wurde.
+
+00:04:33.133 --> 00:04:38.499
+Lies den Abdeckungsbericht mit fehlenden
+Zeilen und Zweigen, statt nur eine Zahl zu
+jagen.
+
+00:04:38.549 --> 00:04:42.771
+Ob deine Tests Fehler wirklich bemerken,
+zeigt dir die Abdeckung nicht.
+
+00:04:42.821 --> 00:04:46.743
+Das prüfst du, indem du den Code einmal
+absichtlich falsch machst.
+
+00:04:48.025 --> 00:04:54.534
+Refactoring bedeutet, vorhandenen Code in
+kleinen Schritten umzubauen, ohne das äußere
+Verhalten zu ändern.
+
+00:04:54.584 --> 00:04:58.273
+Lege einen eigenen Zweig an und sorge zuerst
+für grüne Tests.
+
+00:04:58.323 --> 00:05:03.484
+Fehlen Tests, schreibe
+Charakterisierungstests, die das jetzige
+Verhalten festhalten.
+
+00:05:03.534 --> 00:05:06.304
+Gib dem Agenten genau einen Umbau pro
+Auftrag.
+
+00:05:06.354 --> 00:05:10.901
+Er soll nicht gleichzeitig neue Funktionen
+oder größere Umbauten einführen.
+
+00:05:10.951 --> 00:05:15.621
+Du liest den Diff, lässt die Tests laufen
+und committest den geprüften Stand.
+
+00:05:15.671 --> 00:05:21.077
+Bei Legacy-Code lässt du dir das Verhalten
+zuerst erklären, bevor der Agent etwas
+ändert.
+
+00:05:21.127 --> 00:05:24.755
+So bleibt jeder Schritt nachvollziehbar und
+weniger riskant.
+
+00:05:26.025 --> 00:05:28.484
+Gute Dokumentation wächst mit dem Code.
+
+00:05:28.534 --> 00:05:32.022
+Die Projekt-README enthält Zweck, Start und
+Testbefehl.
+
+00:05:32.072 --> 00:05:36.654
+Docstrings oder JSDoc erklären Verhalten,
+Eingaben, Rückgabe und Fehler.
+
+00:05:36.704 --> 00:05:44.438
+Ein Architecture Decision Record hält
+Kontext, Entscheidung, Status und Folgen
+einer architektonischen Entscheidung fest.
+
+00:05:44.488 --> 00:05:51.900
+Die Agenten-Datei AGENTS oder bei Claude
+Code die Datei CLAUDE bündelt Build-, Test-
+und Stilregeln für den Agenten.
+
+00:05:51.950 --> 00:05:54.280
+Halte diese Dateien kurz und aktuell.
+
+00:05:54.330 --> 00:06:01.292
+Du kontrollierst, welche Befehle wirklich
+funktionieren und welche Entscheidungen
+nicht im Repository stehen.
+
+00:06:01.342 --> 00:06:07.725
+So findet der Agent die nötigen Regeln, ohne
+dass veraltete Anweisungen den Arbeitsablauf
+bestimmen.
+
+00:06:08.983 --> 00:06:12.444
+Vor dem Merge prüfst du den Code mit
+mehreren Werkzeugen.
+
+00:06:12.494 --> 00:06:15.708
+Formatter und Linter finden Stil- und
+Fehlerprobleme.
+
+00:06:15.758 --> 00:06:18.973
+Die Typprüfung ergänzt sie für Python und
+TypeScript.
+
+00:06:19.023 --> 00:06:23.284
+Richte pre-commit lokal ein, damit die
+Checks bei jedem Commit laufen.
+
+00:06:23.334 --> 00:06:27.165
+GitHub Actions führt die Checks bei jedem
+Push automatisch aus.
+
+00:06:27.215 --> 00:06:32.708
+Im geschützten Zweig müssen die geforderten
+Statuschecks bestehen, bevor du mergen
+kannst.
+
+00:06:32.758 --> 00:06:43.795
+Die Befehle auf der Folie zeigen die lokalen
+Checks: ruff räumt auf und formatiert, mypy
+prüft die Typen, pytest startet die Tests,
+und pre-commit richtet das für jeden Commit
+ein.
+
+00:06:43.845 --> 00:06:47.860
+Sicherheits-Scan und Abhängigkeiten prüfst
+du im Sicherheitsmodul.
+
+00:06:47.910 --> 00:06:52.233
+Du kontrollierst die Ausgabe, statt nur auf
+grüne Symbole zu vertrauen.
+
+00:06:53.483 --> 00:06:58.807
+Ein KI-Reviewer kann dir einen frischen
+Blick geben, weil er deine Überlegungen
+nicht mitliest.
+
+00:06:58.857 --> 00:07:06.558
+Du kannst eine zweite Sitzung nutzen oder
+den Review-Befehl von Claude Code
+beziehungsweise das Code-Review von GitHub
+Copilot verwenden.
+
+00:07:06.608 --> 00:07:12.045
+Bitte den Reviewer, gegen die Spezifikation
+auf Korrektheit zu prüfen und Stilfragen
+auszulassen.
+
+00:07:12.095 --> 00:07:15.552
+Verlange als Beweis den ausgeführten Befehl
+und seine Ausgabe.
+
+00:07:15.602 --> 00:07:19.965
+Ein Reviewer wird immer etwas finden,
+deshalb bewertest du jeden Fund einzeln.
+
+00:07:20.015 --> 00:07:21.719
+Setze nicht jeden Vorschlag um.
+
+00:07:21.769 --> 00:07:25.170
+Der Review ersetzt keine Tests und keine
+eigene Entscheidung.
+
+00:07:25.220 --> 00:07:29.073
+Du bleibst der Mensch, der über Übernahme
+oder Ablehnung entscheidet.
+
+00:07:30.358 --> 00:07:32.967
+Deine Qualitätsroutine hat sechs Schritte.
+
+00:07:33.017 --> 00:07:38.223
+Lege zuerst einen Zweig an und prüfe mit dem
+Statusbefehl von git, ob er aktiv ist.
+
+00:07:38.273 --> 00:07:43.225
+Lass den Agenten die Testliste und einen
+ersten Test erstellen und prüfe beide.
+
+00:07:43.275 --> 00:07:45.061
+Der Testlauf muss rot melden.
+
+00:07:45.111 --> 00:07:49.366
+Der Agent ändert den Code bis grün, ohne die
+Testdateien anzufassen.
+
+00:07:49.416 --> 00:07:52.595
+Prüfe im Diff, dass keine Testdatei geändert
+wurde.
+
+00:07:52.645 --> 00:07:57.787
+Führe Linter, Typprüfung und Tests lokal
+aus, bis alle Befehle ohne Fehler laufen.
+
+00:07:57.837 --> 00:08:01.017
+Aktualisiere die Doku mit dem aktuellen
+Testbefehl.
+
+00:08:01.067 --> 00:08:06.209
+Committe den geprüften Stand, pushe ihn und
+warte, bis GitHub Actions grün meldet.
+
+00:08:06.259 --> 00:08:08.488
+Erst dann führst du den Merge durch.

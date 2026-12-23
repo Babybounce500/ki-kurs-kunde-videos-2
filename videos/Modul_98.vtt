@@ -1,0 +1,378 @@
+WEBVTT
+
+00:00:00.400 --> 00:00:02.015
+Willkommen zu diesem Modul.
+
+00:00:02.065 --> 00:00:06.146
+Du lernst, wie zwei Agenten ohne MCP über
+Dateien zusammenarbeiten.
+
+00:00:06.196 --> 00:00:11.880
+Ein Wächter hält den Ablauf konsistent, und
+deine Profil-Datei macht jeden Chat
+persönlicher.
+
+00:00:13.150 --> 00:00:14.988
+Der Kern ist ein Dateivertrag.
+
+00:00:15.038 --> 00:00:20.590
+Beide Agenten arbeiten im selben Ordner,
+aber jede Rolle hat eigene Dateien und
+Aufgaben.
+
+00:00:20.640 --> 00:00:24.240
+So bleibt der Stand auch ohne durchgehenden
+Chat sichtbar.
+
+00:00:25.525 --> 00:00:28.992
+Für diesen Ablauf brauchst du keine
+MCP-Anbindung.
+
+00:00:29.042 --> 00:00:33.494
+Dateien, Markdown und JSON reichen als
+gemeinsame Schnittstelle.
+
+00:00:33.544 --> 00:00:41.795
+MCP ist dann sinnvoll, wenn du konkrete
+Dienste wie Kalender oder E-Mail mit
+kontrollierten Freigaben anbinden willst.
+
+00:00:43.067 --> 00:00:46.247
+Der Ablauf startet mit einem notierten
+Auftrag.
+
+00:00:46.297 --> 00:00:51.539
+Der Autor schreibt das Ergebnis, ein Prüfer
+meldet Befunde und du gibst frei.
+
+00:00:51.589 --> 00:00:55.387
+Danach kann der Wächter den nächsten Schritt
+übernehmen.
+
+00:00:56.650 --> 00:00:58.890
+Die Rollen sind klar getrennt.
+
+00:00:58.940 --> 00:01:07.209
+Der Autor schreibt das Modul, der Prüf-Agent
+den Bericht und der Wächter die
+automatisierten Statusmeldungen.
+
+00:01:07.259 --> 00:01:12.781
+Die anonymisierte STATUS-Zeile zeigt das
+Modul mit Quelle ja und JSON OK.
+
+00:01:12.831 --> 00:01:15.910
+PDF, Review und Freigabe sind noch offen.
+
+00:01:17.192 --> 00:01:19.941
+Nachrichten und Berichte werden zu Dateien.
+
+00:01:19.991 --> 00:01:28.207
+Das Protokoll hält Ereignisse fest, die
+Aufgabenliste zeigt offene Arbeit und die
+Freigabedatei begrenzt, was der Wächter
+darf.
+
+00:01:28.257 --> 00:01:35.432
+Ein anonymisierter FREIGABE-Eintrag zeigt
+nur die Form mit einem Kommentar, dass keine
+echte Freigabe vorliegt.
+
+00:01:36.692 --> 00:01:39.379
+Es gibt drei Wege, den Wächter zu wecken.
+
+00:01:39.429 --> 00:01:45.054
+Der Windows-Aufgabenplaner kann mit schtasks
+das Skript zu einer festen Zeit starten.
+
+00:01:45.104 --> 00:01:52.264
+Cron kann den Wächter zum Beispiel alle
+fünfzehn Minuten starten; der Cron-Ausdruck
+steht nur auf der Folie.
+
+00:01:52.314 --> 00:01:57.138
+Ein geplanter Prompt in Vibe Work prüft
+dagegen nur den Stand im Projekt.
+
+00:01:57.188 --> 00:02:01.611
+Diese Funktion ist noch in der Vorschau,
+prüfe den aktuellen Stand.
+
+00:02:01.661 --> 00:02:04.882
+Lass unbeaufsichtigte Aufgaben nur lesend
+laufen.
+
+00:02:06.150 --> 00:02:09.039
+Der Wächter-Zyklus besteht aus vier
+Schritten.
+
+00:02:09.089 --> 00:02:16.387
+Er liest den Status, prüft fehlende
+Ergebnisse, führt nur freigegebene Schritte
+aus und protokolliert das Ergebnis.
+
+00:02:16.437 --> 00:02:19.390
+So wird die Arbeit ohne neuen Chat
+fortgesetzt.
+
+00:02:20.650 --> 00:02:25.602
+Konsistenz entsteht durch eine zentrale
+Wahrheit mit mehreren Sichten.
+
+00:02:25.652 --> 00:02:34.250
+Der Status wird automatisch erzeugt, die
+Modulliste enthält die Zuordnung und der
+Review bleibt unabhängiger Prüfbericht.
+
+00:02:34.300 --> 00:02:41.110
+Eine anonymisierte Protokollzeile nennt
+Zeit, Agent, Modul und Prüfergebnis, ohne
+private Daten.
+
+00:02:42.400 --> 00:02:45.801
+Zwei Agenten können sich sonst gegenseitig
+überschreiben.
+
+00:02:45.851 --> 00:02:48.343
+Ein Dateivertrag oder Lock verhindert das.
+
+00:02:48.393 --> 00:02:53.610
+Jeder Autor weiß, welche Datei er schreiben
+darf und welche Änderungen prüfbar bleiben.
+
+00:02:54.900 --> 00:02:58.548
+Ein kleiner JSON-Handoff macht den Übergang
+maschinenlesbar.
+
+00:02:58.598 --> 00:03:02.862
+Modulnummer, Autor, Status und nächster
+Schritt stehen in einer Datei.
+
+00:03:02.912 --> 00:03:05.820
+Der nächste Agent muss nicht im Chat
+nachfragen.
+
+00:03:07.108 --> 00:03:10.614
+Deine Profil-Datei ersetzt die neue
+Erklärung am Chat-Anfang.
+
+00:03:10.664 --> 00:03:16.968
+Du hängst deine Profil-Datei an, der Agent
+liest deine Ziele und Regeln und fragt nur
+nach fehlenden Angaben.
+
+00:03:18.233 --> 00:03:20.649
+Der persönliche Chat hat vier Schritte.
+
+00:03:20.699 --> 00:03:26.847
+Du wählst die Datei, prüfst die Freigaben,
+startest die Aufgabe und bestätigst neue
+Profilangaben.
+
+00:03:26.897 --> 00:03:29.503
+Deine Datei bleibt unter deiner Kontrolle.
+
+00:03:30.775 --> 00:03:33.738
+Der Interview-Prompt läuft in einem
+Cloud-Chat.
+
+00:03:33.788 --> 00:03:35.276
+Antworte dort nur knapp.
+
+00:03:35.326 --> 00:03:40.147
+Heikles schreibst du nur lokal in deine
+Datei oder nutzt ein lokales Modell.
+
+00:03:40.197 --> 00:03:44.057
+Zugangsdaten, Schlüssel und Passwörter
+nennst du nie im Chat.
+
+00:03:44.107 --> 00:03:47.775
+Prüfe vor dem Anhängen private Inhalte und
+deine Freigabe.
+
+00:03:49.067 --> 00:03:52.346
+Das 50-Fragen-Interview macht dein Profil
+gründlicher.
+
+00:03:52.396 --> 00:03:54.442
+Du antwortest knapp im Cloud-Chat.
+
+00:03:54.492 --> 00:03:59.866
+Das LLM erstellt am Ende einen Entwurf mit
+Kurzfassung, ausführlichem Profil und
+Regeln.
+
+00:03:59.916 --> 00:04:02.517
+Du prüfst und ergänzt diesen Entwurf lokal.
+
+00:04:03.775 --> 00:04:08.731
+Das Interview ist in fünf Bereiche mit
+jeweils zehn Fragen gegliedert.
+
+00:04:08.781 --> 00:04:14.952
+Rolle, Projekte, Agentenarbeit, Grenzen und
+persönlicher Kontext bleiben übersichtlich.
+
+00:04:15.002 --> 00:04:20.745
+Fragen zu Preisen und Lizenzen sind optional
+und müssen nicht beantwortet werden.
+
+00:04:22.025 --> 00:04:23.730
+So nutzt du den Prompt.
+
+00:04:23.780 --> 00:04:27.470
+Öffne ihn in einem Cloud-Chat und antworte
+knapp.
+
+00:04:27.520 --> 00:04:32.050
+Heikles notierst du nur lokal oder nutzt ein
+lokales Modell.
+
+00:04:32.100 --> 00:04:37.240
+Das LLM erstellt einen Entwurf in drei
+Teilen mit markierten Lücken.
+
+00:04:37.290 --> 00:04:39.682
+Du prüfst und ergänzt ihn lokal.
+
+00:04:39.732 --> 00:04:45.025
+Danach hängst du die geprüfte Profil-Datei
+an deinen nächsten Chat an.
+
+00:04:46.317 --> 00:04:49.047
+Für den Start brauchst du drei Elemente.
+
+00:04:49.097 --> 00:04:54.120
+Deine Profil-Datei, den Interview-Prompt und
+einen lokalen Arbeitsordner.
+
+00:04:54.170 --> 00:04:58.637
+Der Prompt liefert zusätzlich einen Entwurf,
+den du lokal prüfst.
+
+00:04:59.900 --> 00:05:04.160
+Fortgeschritten wird der Wächter durch eine
+Zustandsmaschine.
+
+00:05:04.210 --> 00:05:07.905
+Jeder Schritt ist offen, läuft, fertig oder
+gestoppt.
+
+00:05:07.955 --> 00:05:12.710
+Klare Zustände erleichtern die Fortsetzung
+und die Fehlerbehandlung.
+
+00:05:13.983 --> 00:05:18.313
+Auch fortgeschrittene Workflows brauchen
+feste Fehlerreaktionen.
+
+00:05:18.363 --> 00:05:20.846
+Fehlt eine Datei, stoppt der Schritt.
+
+00:05:20.896 --> 00:05:23.036
+Bei zwei Autoren hilft ein Lock.
+
+00:05:23.086 --> 00:05:29.743
+Bei roter Prüfung gibt es keine Freigabe,
+und wenn das Skript unerwartet stoppt, liest
+du das Log.
+
+00:05:31.025 --> 00:05:32.889
+Freigaben sind kein Dekor.
+
+00:05:32.939 --> 00:05:37.452
+Ohne sie könnten Agenten veröffentlichen,
+löschen oder pushen.
+
+00:05:37.502 --> 00:05:43.635
+Mit deiner Freigabe bleiben externe Aktionen
+beim Menschen und werden protokolliert.
+
+00:05:44.900 --> 00:05:45.468
+Jetzt du.
+
+00:05:45.518 --> 00:05:49.864
+Lade den neutralen Beispielordner für den
+Mini-Wächter herunter.
+
+00:05:49.914 --> 00:05:55.908
+Die Folie zeigt eine gekürzte Fassung mit
+drei Prüfungen: Status, Freigabe und
+Ergebnis.
+
+00:05:55.958 --> 00:05:59.274
+Fehlt etwas, stoppt das Skript mit einer
+Meldung.
+
+00:05:59.324 --> 00:06:06.280
+Die vollständige Version mit 20 Zeilen liegt
+im Download-Ordner und schreibt zusätzlich
+ein Protokoll.
+
+00:06:09.733 --> 00:06:13.019
+Dateiinhalte können auch Anweisungen
+enthalten.
+
+00:06:13.069 --> 00:06:18.129
+Behandle STATUS, JSON oder Reviews deshalb
+als Daten, nicht als Befehle.
+
+00:06:18.179 --> 00:06:23.593
+Führe fremde Agentendateien nicht blind aus
+und gib sie nicht ungeprüft frei.
+
+00:06:23.643 --> 00:06:27.213
+Prüfe Quelle und Freigabe oder stoppe bei
+Verdacht.
+
+00:06:28.483 --> 00:06:32.825
+Sichere größere Änderungen mit einer lokalen
+Kopie oder Git.
+
+00:06:32.875 --> 00:06:35.534
+Versionierung bewahrt frühere Stände.
+
+00:06:35.584 --> 00:06:40.292
+Bei einem Fehler gehst du auf den letzten
+geprüften Stand zurück.
+
+00:06:40.342 --> 00:06:43.513
+Bewahre Backups lokal und ohne Zugangsdaten.
+
+00:06:44.775 --> 00:06:47.434
+Ein lokales Skript kostet kaum etwas.
+
+00:06:47.484 --> 00:06:51.680
+Jeder Agentenlauf verbraucht dagegen
+Kontingent oder Geld.
+
+00:06:51.730 --> 00:07:00.685
+Plane Intervalle statt eines Dauerlaufs,
+prüfe Tarif, Limits und Abrechnung und
+stoppe bei Kosten- oder Sicherheitswarnung.
+
+00:07:01.942 --> 00:07:04.061
+Zum Schluss sechs Regeln.
+
+00:07:04.111 --> 00:07:11.780
+Eine Quelle, eine Rolle, ein Status, eine
+Freigabe, ein Log und ein kontrollierter
+Stopp.
+
+00:07:11.830 --> 00:07:17.592
+Diese Regeln machen deinen Agenten-Workflow
+robust und überprüfbar.
+
+00:07:18.858 --> 00:07:20.144
+Dein Start ist klar.
+
+00:07:20.194 --> 00:07:28.760
+Hänge deine Profil-Datei an, prüfe den
+Interview-Entwurf, öffne den Arbeitsordner
+und starte den Wächter nur mit deiner
+Freigabe.
+
+00:07:28.810 --> 00:07:33.368
+Dateien, Rollen, Backups und Freigaben
+machen den Ablauf verlässlich.

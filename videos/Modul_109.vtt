@@ -1,0 +1,307 @@
+WEBVTT
+
+00:00:00.400 --> 00:00:03.149
+Willkommen zum Modul KI in der
+Landwirtschaft.
+
+00:00:03.199 --> 00:00:11.180
+Es geht um Precision Farming, also um
+Düngen, Spritzen und Bewässern nach Bedarf,
+um Sensoren im Stall und um das Büro des
+Betriebs.
+
+00:00:11.230 --> 00:00:17.872
+Du lernst, wo KI heute wirklich hilft, wo
+sie noch Versprechen ist und welche
+Pflichten sie dir nicht abnimmt.
+
+00:00:17.922 --> 00:00:23.530
+Die Beispiele kommen vor allem aus
+Deutschland, mit Hinweisen auf Österreich
+und die Schweiz.
+
+00:00:24.817 --> 00:00:27.280
+Zuerst der Blick auf die Betriebe.
+
+00:00:27.330 --> 00:00:37.554
+Laut einer Befragung von Bitkom aus dem Jahr
+2024 nutzen 9 Prozent der Betriebe KI
+bereits, 38 Prozent planen oder diskutieren
+den Einsatz.
+
+00:00:37.604 --> 00:00:41.988
+Je größer der Betrieb, desto eher
+beschäftigt er sich damit.
+
+00:00:42.038 --> 00:00:49.454
+Das größte Hemmnis für die Digitalisierung
+sind die hohen Investitionskosten, genannt
+von 75 Prozent.
+
+00:00:49.504 --> 00:00:53.297
+Neuere Zahlen dieser Befragung gibt es
+bisher nicht.
+
+00:00:54.567 --> 00:00:55.763
+Die Datenquellen.
+
+00:00:55.813 --> 00:01:07.783
+Die Satelliten Sentinel-2 liefern Bilder mit
+bis zu zehn Metern Bodenauflösung etwa alle
+fünf Tage, und die Daten sind kostenlos,
+wobei Wolken Lücken reißen können.
+
+00:01:07.833 --> 00:01:11.081
+Drohnen eignen sich für Karten und
+Bonituren.
+
+00:01:11.131 --> 00:01:17.384
+Pflanzenschutzmittel dürfen aber nicht ohne
+Genehmigung per Drohne ausgebracht werden.
+
+00:01:17.434 --> 00:01:23.760
+Bodensensoren können helfen, ersetzen aber
+nicht die vorgeschriebene Bodenuntersuchung.
+
+00:01:23.810 --> 00:01:34.607
+Aus Terminal und Telematik kommen
+Maschinendaten, und in der Befragung von
+2024 nannten 59 Prozent fehlende
+einheitliche Schnittstellen als Hemmnis.
+
+00:01:35.858 --> 00:01:39.282
+Teilflächen-Düngung lohnt sich nicht auf
+jedem Schlag.
+
+00:01:39.332 --> 00:01:59.097
+Nach Angaben der Landwirtschaftlichen
+Untersuchungs- und Forschungsanstalt
+Nord-West, kurz LUFA, ist sie nur sinnvoll,
+wenn mindestens 25 Prozent der Fläche
+mindestens 25 Prozent Ertragsunterschied
+zeigen, mehr als zwei Bodenarten vorkommen
+oder die nutzbare Feldkapazität um mehr als
+40 Millimeter schwankt.
+
+00:01:59.147 --> 00:02:03.215
+Bring vorher pH sowie Phosphor, Kalium und
+Magnesium in Ordnung.
+
+00:02:03.265 --> 00:02:09.327
+Dann lässt du die Applikationskarte vom
+Dienstleister oder im Farm-Management-System
+erstellen.
+
+00:02:09.377 --> 00:02:14.988
+Vergleiche über mehrere Jahre, denn ein
+einzelnes Jahr auf einem Schlag ist kein
+Beweis.
+
+00:02:16.275 --> 00:02:24.640
+Prognosemodelle zeigen, wann Krankheitsdruck
+entsteht, etwa im Portal ISIP, kurz für
+Informationssystem Integrierte
+Pflanzenproduktion.
+
+00:02:24.690 --> 00:02:32.120
+Kamerasysteme erkennen, wo Unkraut steht,
+und spritzen nur dort, etwa One Smart Spray
+oder See and Spray von John Deere.
+
+00:02:32.170 --> 00:02:42.654
+Das Schweizer Agrarforschungszentrum
+Agroscope hält mit Precision Farming
+insgesamt mindestens 25 Prozent weniger
+Pflanzenschutzmittel für viele Kulturen für
+erreichbar.
+
+00:02:42.704 --> 00:02:47.391
+Das ist ein Ziel aus einem Projekt und keine
+gemessene Einsparung je Kultur.
+
+00:02:47.441 --> 00:02:50.258
+Herstellerangaben sind keine geprüften
+Fakten.
+
+00:02:50.308 --> 00:02:55.245
+Die Mittelwahl triffst du nach Zulassung und
+Beratung, nicht nach einem Chatbot.
+
+00:02:56.525 --> 00:02:58.435
+Bewässerung: Wasser nach Bedarf.
+
+00:02:58.485 --> 00:03:01.804
+Wetterprognose und Bodenfeuchte geben die
+Richtung vor.
+
+00:03:01.854 --> 00:03:08.664
+Der Deutsche Wetterdienst bietet dafür den
+Dienst agrowetter Beregnung und einen
+kostenlosen Bodenfeuchteviewer.
+
+00:03:08.714 --> 00:03:16.811
+Wer Grundwasser für die Feldberegnung
+entnimmt, braucht in der Regel eine
+wasserrechtliche Erlaubnis, die Ausnahmen
+sind eng gefasst.
+
+00:03:16.861 --> 00:03:20.915
+Die Wassermengen musst du nachvollziehbar
+zählen und dokumentieren.
+
+00:03:20.965 --> 00:03:30.225
+Eine unabhängige Bewertung KI-gesteuerter
+Bewässerung im Ackerbau in Deutschland,
+Österreich und der Schweiz haben wir bei der
+Recherche nicht gefunden.
+
+00:03:31.483 --> 00:03:33.185
+Stall: Sensoren an der Kuh.
+
+00:03:33.235 --> 00:03:35.847
+Ein Pansenbolus ist ein Sensor im Pansen.
+
+00:03:35.897 --> 00:03:43.700
+Hersteller versprechen die Früherkennung von
+Fieber und Stoffwechselerkrankungen sowie
+Hinweise auf Brunst und Abkalbung.
+
+00:03:43.750 --> 00:03:51.554
+Die Brunsterkennung über die Aktivität
+bewertet die Bayerische Landesanstalt für
+Landwirtschaft als bereits sehr präzise.
+
+00:03:51.604 --> 00:03:58.369
+Bei einem KI-Modul zur Mastitis-Frühwarnung
+handelt es sich um Herstellerangaben ohne
+unabhängige Studie.
+
+00:03:58.419 --> 00:04:05.833
+Eine Warnung heißt hinschauen, nicht
+automatisch behandeln, und die laufenden
+Lizenzkosten gehören in die Rechnung.
+
+00:04:07.108 --> 00:04:07.608
+Das Büro.
+
+00:04:07.658 --> 00:04:13.049
+Die KI fasst Merkblätter und Richtlinien
+zusammen und erstellt Checklisten für
+Nachweise.
+
+00:04:13.099 --> 00:04:18.489
+Den Antrag stellst du selbst im
+Landesportal, Fristen prüfst du gegen
+offizielle Quellen.
+
+00:04:18.539 --> 00:04:27.170
+Bei der Düngeplanung ist die KI eine
+Rechenhilfe, Rechenweg und Werte musst du
+nach der Düngeverordnung und dem Programm
+deines Landes prüfen.
+
+00:04:27.220 --> 00:04:32.305
+Schreibe nie Namen, Betriebsnummern, IBAN
+oder Flurstücke in einen Verbraucher-Chat.
+
+00:04:32.355 --> 00:04:36.278
+KI-Text ist keine Aufzeichnung, die
+Verantwortung bleibt bei dir.
+
+00:04:37.567 --> 00:04:44.939
+Wer Pflanzenschutz anwendet oder berät,
+braucht Sachkunde, und die Fortbildung muss
+innerhalb von drei Jahren erfolgen.
+
+00:04:44.989 --> 00:04:45.289
+Ab 1.
+
+00:04:45.301 --> 00:04:54.794
+Januar 2027 müssen
+Pflanzenschutz-Aufzeichnungen elektronisch
+und maschinenlesbar sein, ein PDF reicht
+nicht, Details klärst du mit deiner
+Landesbehörde.
+
+00:04:54.844 --> 00:05:03.776
+Den Düngebedarf zeichnest du vor dem
+Aufbringen auf, die Düngung selbst
+spätestens 14 Tage danach, und beides musst
+du sieben Jahre aufbewahren.
+
+00:05:03.826 --> 00:05:15.440
+Fordert die Behörde für die Gemeinsame
+Agrarpolitik, kurz GAP, Fotos an, nimmst du
+sie nur direkt in der offiziellen App deines
+Landes auf, Galeriefotos lassen sich dafür
+nicht verwenden.
+
+00:05:15.490 --> 00:05:18.621
+In Österreich und der Schweiz gelten eigene
+Regeln.
+
+00:05:18.671 --> 00:05:21.677
+Frag deine Landwirtschaftskammer oder den
+Kanton.
+
+00:05:22.942 --> 00:05:24.561
+Deine Daten, deine Verträge.
+
+00:05:24.611 --> 00:05:25.038
+Seit 12.
+
+00:05:25.088 --> 00:05:34.636
+September 2025 gibt dir der EU Data Act als
+Nutzer vernetzter Maschinen Zugang zu den
+Daten, die das Produkt erzeugt, und das
+Recht, sie an Dritte weiterzugeben.
+
+00:05:34.686 --> 00:05:43.578
+Daten, die der Hersteller mit eigenen
+Algorithmen daraus ableitet, sind in der
+Regel nicht umfasst, und in der Schweiz gilt
+der Data Act nicht direkt.
+
+00:05:43.628 --> 00:05:56.455
+Ein Eigentum an Daten gibt es nach deutschem
+Recht nicht, deshalb regeln Verträge den
+Rest, und als Vorlage dienen die
+Musterbedingungen für Agrardaten des
+Bundesministeriums für Landwirtschaft,
+Ernährung und Heimat.
+
+00:05:56.505 --> 00:06:04.682
+Für Mitarbeiterdaten gilt die
+Datenschutz-Grundverordnung, kurz DSGVO, und
+für Fahrer-Telematik brauchst du eine
+geklärte Rechtsgrundlage.
+
+00:06:05.942 --> 00:06:06.431
+Jetzt du.
+
+00:06:06.481 --> 00:06:11.220
+Wähle ein Problem, etwa deine
+Pflanzenschutz-Doku oder einen heterogenen
+Schlag.
+
+00:06:11.270 --> 00:06:15.170
+Sammle die vorhandenen Daten aus Kartei,
+Terminal und Bodenproben.
+
+00:06:15.220 --> 00:06:30.375
+Prüfe vorab, was kostenlos ist, und teste
+danach Werkzeuge wie den Copernicus Data
+Space, die kostenlose Doku-App DiPAgE des
+Julius Kühn-Instituts, ISIP und den
+Maschinenkostenrechner MaKost des
+Kuratoriums für Technik und Bauwesen in der
+Landwirtschaft.
+
+00:06:30.425 --> 00:06:34.565
+Lass den Assistenten Entwürfe und Fragen für
+die Beratung vorbereiten.
+
+00:06:34.615 --> 00:06:40.252
+Prüfe das Ergebnis mit deinem Berater, miss
+ein Jahr und entscheide dann über eine
+Investition.
